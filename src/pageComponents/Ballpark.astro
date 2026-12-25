@@ -1,0 +1,285 @@
+---
+/*
+ * Ballpark AI page component: header (brand, AI status/connect, language
+ * selector, share, GitHub, AI settings), the game card (ready / play / done +
+ * AI strip), footer icons (share, contact, GitHub), and the AI settings and
+ * contact sheets. All visible static text is translated at build time with
+ * translate(lang, …); the browser script translates dynamic strings with t().
+ */
+import { translate } from '../lib/i18n.js';
+import { LANGS, localeOf, localizedHref } from '../lib/locales.js';
+import { SITE } from '../content.js';
+import { pairOverridesFor } from '../lib/pairs-i18n.js';
+
+const { lang = 'en' } = Astro.props;
+const t = (key, vars) => translate(lang, key, vars);
+const current = localeOf(lang);
+/* Only the current locale's pair translations are embedded in the page, keeping
+   the client bundle small while the game content matches the page language. */
+const pairOverrides = JSON.stringify(pairOverridesFor(lang) || {}).replace(/</g, '\\u003c');
+---
+
+<a class="skipLink" href="#card">{t('ready.play')}</a>
+
+<header class="topbar">
+  <div class="topbarInner">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="4" y="12" width="6" height="8" rx="1.6" fill="#bfd0ff"/><rect x="13" y="4" width="6" height="16" rx="1.6" fill="#fff"/></svg>
+      </span>
+      <b class="brandName">{t('brand.name')}</b>
+    </div>
+    <div class="barRight">
+      <button class="statusPill" id="statusPill" type="button" hidden title={t('status.pillTitle')}>
+        <i></i><span id="statusText">{t('status.local')}</span>
+      </button>
+      <button class="btn primary connectBtn" id="connectBtn" type="button" hidden>
+        <svg class="connectIco" viewBox="5 1 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
+        <span class="connectTxt">{t('connect.btn')}</span><span class="connectShort">AI</span>
+      </button>
+
+      <div class="lang-select" id="langSelect">
+        <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+          <span class="lang-full">{current.label}</span><span class="lang-code">{current.short}</span>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="lang-menu" role="listbox" hidden>
+          {LANGS.map((l) => (
+            <li role="option" data-value={localizedHref(l.code)} data-full={l.label} data-code={l.short} data-lang={l.code} aria-selected={lang === l.code ? 'true' : 'false'}>{l.label}</li>
+          ))}
+        </ul>
+      </div>
+
+      <button class="shareBtn" id="shareBtn" type="button" aria-label={t('nav.share')} title={t('nav.share')}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        <span class="shareTxt">{t('nav.share')}</span>
+      </button>
+      <a class="iconBtn" href={SITE.github} target="_blank" rel="noopener" aria-label={t('nav.github')} title={t('nav.github')}>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+      </a>
+      <button class="iconBtn" id="settingsBtn" type="button" aria-label={t('settings.title')} title={t('status.pillTitle')} hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h7M16 7h4M4 17h3M12 17h8"/><circle cx="13.5" cy="7" r="2.2"/><circle cx="9.5" cy="17" r="2.2"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="app">
+  <h1 class="srOnly">{t('brand.name')}</h1>
+  <section class="card" id="card">
+    <header class="top">
+      <span class="badge" id="day"></span>
+      <span class="badge" id="clock" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg>
+        <span id="secs">20</span>
+      </span>
+      <button class="btn icon" id="mute" type="button" aria-label={t('play.mute')}></button>
+    </header>
+
+    <div class="marks" id="marks" aria-hidden="true"></div>
+
+    <div id="ready">
+      <h2>{t('ready.h2')}</h2>
+      <div class="demo" aria-hidden="true">
+        <div class="stage">
+          <div class="col"><div class="colInner"><div class="bar" style="--h: 15px"></div></div></div>
+          <div class="col">
+            <div class="colInner">
+              <div class="bar mine" style="--h: 105px; --from: 15px">
+                <span class="grip"></span>
+                <b class="tag">7×</b>
+                <span class="hand" data-icon="Pointer"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="things">
+          <div class="thing"><span class="art plain" data-icon="Sun"></span><span class="name">{t('demo.day')}</span></div>
+          <div class="thing"><span class="art" data-icon="CalendarDays"></span><span class="name">{t('demo.week')}</span></div>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><span class="ico" data-icon="MoveVertical"></span><span set:html={t('ready.rule1')}></span></li>
+        <li><span class="ico" data-icon="Target"></span><span set:html={t('ready.rule2')}></span></li>
+        <li><span class="ico" data-icon="Users"></span><span set:html={t('ready.rule3')}></span></li>
+      </ul>
+      <p class="meta">{t('ready.meta')}</p>
+      <button class="btn primary tall wide" id="start" type="button">{t('ready.play')}</button>
+    </div>
+
+    <div id="play" hidden>
+      <h2 id="q"></h2>
+      <div class="stage" id="stage" tabindex="0" role="slider" aria-label={t('play.aria')} aria-valuemin="1" aria-valuemax="10000">
+        <div class="col"><div class="colInner"><div class="bar" id="barA"></div></div></div>
+        <div class="col">
+          <div class="colInner">
+            <div class="bar mine" id="barB"><span class="grip"></span></div>
+            <div class="youGhost" id="ghost" hidden></div>
+          </div>
+          <span class="youGhostTag" id="ghostYou" hidden>{t('play.you')}</span>
+          <span class="youGhostTag" id="ghostTag" hidden></span>
+        </div>
+      </div>
+      <div class="things" id="things">
+        <div class="thing">
+          <span class="art plain" id="artA"><span class="glyph"></span></span>
+          <span class="name" id="nameA"></span>
+          <span class="val" id="valA"></span>
+        </div>
+        <div class="thing">
+          <span class="art" id="artB"><span class="glyph"></span></span>
+          <span class="name" id="nameB"></span>
+          <span class="val" id="valB"></span>
+        </div>
+      </div>
+      <form class="row" id="form" autocomplete="off">
+        <div class="field" id="field">
+          <span class="times" aria-hidden="true">×</span>
+          <input id="guess" type="text" inputmode="decimal" enterkeyhint="go" spellcheck="false" aria-label={t('play.aria')} />
+        </div>
+        <button class="btn primary tall" id="go">{t('play.guess')}</button>
+      </form>
+      <div id="result" hidden>
+        <p class="grade pop" id="grade"></p>
+        <div class="row">
+          <strong class="answer" id="answer" aria-live="polite"></strong>
+          <span class="chips">
+            <span class="badge pop" id="miss"></span>
+            <span class="badge solid pop" id="pts"></span>
+          </span>
+        </div>
+        <div class="crowd" id="crowd" hidden>
+          <div class="bins" id="bins" aria-hidden="true"></div>
+          <p class="standing" id="standing"></p>
+        </div>
+      </div>
+      <p class="how" id="how" hidden>
+        <span id="howText"></span>
+        <a id="src" target="_blank" rel="noopener" aria-label={t('play.source')} title={t('play.source')}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3" /></svg>
+        </a>
+      </p>
+      <button class="btn primary tall wide" id="next" type="button" hidden>{t('play.next')}</button>
+    </div>
+
+    <div id="done" hidden>
+      <p class="total"><span id="total"></span><small>/500</small></p>
+      <p class="aiLine" id="setBy"></p>
+      <button class="btn primary tall wide" id="newSet" type="button">{t('done.newSet')}</button>
+      <div class="row">
+        <span class="badge" id="countdown" title={t('done.countdownTitle')}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+          <span id="wait"></span>
+        </span>
+        <button class="btn tall" id="copy" type="button">{t('done.copy')}</button>
+      </div>
+      <textarea id="share" readonly hidden aria-label={t('done.shareAria')}></textarea>
+    </div>
+
+    <div class="aiStrip">
+      <span class="aiBadge" id="aiBadge">{t('ai.badgeLocal')}</span>
+      <span class="aiLine" id="aiLine"></span>
+      <button class="linkBtn" id="aiSettingsBtn" type="button">{t('ai.settingsBtn')}</button>
+    </div>
+  </section>
+</main>
+
+<footer class="siteFoot">
+  <div class="footIcons">
+    <button class="footIcon" id="footShare" type="button" aria-label={t('foot.share')} title={t('foot.share')}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+    </button>
+    <button class="footIcon" id="contactBtn" data-contact-open type="button" aria-label={t('foot.contact')} title={t('foot.contact')}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+    </button>
+    <a class="footIcon" href={SITE.github} target="_blank" rel="noopener" aria-label={t('foot.gh')} title={t('foot.gh')}>
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+    </a>
+  </div>
+</footer>
+
+<!-- AI settings sheet -->
+<div class="sheet" id="settingsSheet" hidden>
+  <div class="sheetBackdrop" data-close-settings></div>
+  <form class="sheetPanel" id="settingsForm" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" novalidate>
+    <div class="sheetHead">
+      <div>
+        <h2 id="settingsTitle">{t('settings.title')}</h2>
+        <p>{t('settings.sub')}</p>
+      </div>
+      <button class="closeBtn" type="button" data-close-settings aria-label={t('settings.closeAria')} title={t('settings.closeAria')}>✕</button>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgUrl"><span>{t('settings.url')}</span> <span>https://…</span></label>
+      <input class="input" id="cfgUrl" type="url" autocomplete="off" spellcheck="false" placeholder="https://api.openai.com/v1" />
+      <p class="hintLine"><span>{t('settings.resolved')}</span> <code id="cfgResolved">—</code></p>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgKey"><span>{t('settings.key')}</span> <span>{t('settings.keyNote')}</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…" />
+        <button class="btn ghost" id="toggleKey" type="button">{t('settings.show')}</button>
+      </div>
+      <p class="hintLine">{t('settings.keyHint')}</p>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgModel"><span>{t('settings.model')}</span> <span>{t('settings.modelNote')}</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgModel" type="text" autocomplete="off" spellcheck="false" placeholder="gpt-4o-mini" />
+        <button class="btn ghost" id="fetchModels" type="button">{t('settings.list')}</button>
+      </div>
+      <div class="modelChips" id="modelChips" hidden></div>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgTemp"><span>{t('settings.temp')}</span> <span>{t('settings.tempNote')}</span></label>
+      <div class="sliderRow">
+        <input id="cfgTemp" type="range" min="0" max="1.2" step="0.05" value="0.6" />
+        <span class="sliderVal" id="cfgTempVal">0.60</span>
+      </div>
+    </div>
+
+    <div class="sheetFoot">
+      <button class="btn ghost" id="testConn" type="button">{t('settings.test')}</button>
+      <button class="btn primary" type="submit">{t('settings.save')}</button>
+      <div class="testResult" id="testResult"></div>
+    </div>
+
+    <p class="privacy" set:html={t('settings.privacyHtml')}></p>
+  </form>
+</div>
+
+<!-- contact sheet -->
+<div class="sheet" id="contactSheet" hidden>
+  <div class="sheetBackdrop" data-close-contact></div>
+  <form class="sheetPanel contactPanel" id="contactForm" role="dialog" aria-modal="true" aria-labelledby="contactTitle" novalidate>
+    <div class="sheetHead">
+      <div>
+        <h2 id="contactTitle">{t('contact.title')}</h2>
+      </div>
+      <button class="closeBtn" type="button" data-close-contact aria-label={t('settings.closeAria')} title={t('settings.closeAria')}>✕</button>
+    </div>
+    <label class="cField"><span>{t('contact.name')}</span>
+      <input class="input" id="cfName" name="name" type="text" required maxlength="100" autocomplete="name" />
+    </label>
+    <label class="cField"><span>{t('contact.email')}</span>
+      <input class="input" id="cfEmail" name="email" type="email" required maxlength="200" autocomplete="email" />
+    </label>
+    <label class="cField"><span>{t('contact.message')}</span>
+      <textarea class="input" id="cfMessage" name="message" rows="5" required minlength="10" maxlength="5000"></textarea>
+    </label>
+    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn primary cSend" id="cfSend" type="submit"><span>{t('contact.send')}</span></button>
+    <p class="cStatus" id="contactStatus" role="status" hidden></p>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="pairOverrides" set:html={pairOverrides}></script>
+<script>
+  import '../scripts/app.js';
+</script>

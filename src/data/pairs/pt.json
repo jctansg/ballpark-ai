@@ -1,0 +1,1099 @@
+{
+  "coffee": {
+    "q": "Quantas vezes mais cafeína tem uma xícara de café do que uma lata de Coca-Cola?",
+    "a": {
+      "name": "Lata de Coca-Cola",
+      "value": "34 mg"
+    },
+    "b": {
+      "name": "Xícara de café",
+      "value": "cerca de 95 mg"
+    },
+    "how": "Uma xícara de 8 onças de café coado contra uma lata de 12 onças.",
+    "show": "cerca de 2,8"
+  },
+  "pyramid": {
+    "q": "Quantas vezes a Grande Pirâmide é mais antiga que os Estados Unidos?",
+    "a": {
+      "name": "Estados Unidos",
+      "value": "250 anos"
+    },
+    "b": {
+      "name": "Grande Pirâmide",
+      "value": "cerca de 4.600 anos"
+    },
+    "how": "Construído por volta de 2560 a.C. Os EUA declararam independência em 1776.",
+    "show": "cerca de 18"
+  },
+  "moongap": {
+    "q": "Quantas Terras caberiam no espaço entre a Terra e a Lua?",
+    "a": {
+      "name": "Terra",
+      "value": "12.742 km de largura"
+    },
+    "b": {
+      "name": "Distância até a Lua",
+      "value": "384.400 km"
+    },
+    "how": "Lado a lado, cerca de 30 Terras abrangem a distância média.",
+    "show": "cerca de 30"
+  },
+  "venus": {
+    "q": "Quantas vezes mais Vênus leva para girar uma vez do que a Terra?",
+    "a": {
+      "name": "Terra",
+      "value": "1 dia"
+    },
+    "b": {
+      "name": "Vênus",
+      "value": "243 dias"
+    },
+    "how": "Vênus gira tão lentamente que seu ano é mais curto que uma volta."
+  },
+  "burj": {
+    "q": "Quantas pessoas, empilhadas da cabeça aos pés, chegariam ao topo do Burj Khalifa?",
+    "a": {
+      "name": "Uma pessoa",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Burj Khalifa",
+      "value": "828 metros"
+    },
+    "how": "O edifício mais alto do mundo, em Dubai.",
+    "show": "cerca de 490"
+  },
+  "everest": {
+    "q": "Quantas vezes mais alto é o Monte Everest do que o Burj Khalifa?",
+    "a": {
+      "name": "Burj Khalifa",
+      "value": "828 metros"
+    },
+    "b": {
+      "name": "Monte Everest",
+      "value": "8.849 m"
+    },
+    "how": "O cume do Everest acima do nível do mar, contra o Burj desde a sua base, que fica perto do nível do mar."
+  },
+  "heart": {
+    "q": "Quantas vezes mais rápido o coração de um beija-flor pode bater do que o seu?",
+    "a": {
+      "name": "Seu coração",
+      "value": "cerca de 70 por minuto"
+    },
+    "b": {
+      "name": "Beija-flor",
+      "value": "até 1.260 por minuto"
+    },
+    "how": "O coração de um adulto em repouso comparado à frequência mais rápida medida em um beija-flor.",
+    "show": "cerca de 18"
+  },
+  "sun": {
+    "q": "Quantas vezes mais largo é o Sol do que a Terra?",
+    "a": {
+      "name": "Terra",
+      "value": "12.742 quilômetros"
+    },
+    "b": {
+      "name": "O Sol",
+      "value": "1,39 milhão de km"
+    },
+    "how": "Dentro dele caberiam cerca de 1,3 milhão de Terras."
+  },
+  "redwood": {
+    "q": "Quantas vezes mais alta é a árvore viva mais alta do que uma pessoa?",
+    "a": {
+      "name": "Uma pessoa",
+      "value": "1,7m"
+    },
+    "b": {
+      "name": "Árvore mais alta",
+      "value": "116 metros"
+    },
+    "how": "Hyperion, uma sequoia costeira na Califórnia.",
+    "show": "cerca de 68"
+  },
+  "iss": {
+    "q": "Quantas vezes mais rápido que um jato de passageiros a Estação Espacial voa?",
+    "a": {
+      "name": "Jato de passageiros",
+      "value": "cerca de 900 km/h"
+    },
+    "b": {
+      "name": "Estação Espacial",
+      "value": "cerca de 28.000 km/h"
+    },
+    "how": "Ela dá a volta na Terra a cada 90 minutos.",
+    "show": "cerca de 31"
+  },
+  "universe": {
+    "q": "Quantas vezes mais velho é o universo que a Terra?",
+    "a": {
+      "name": "Terra",
+      "value": "4,54 bilhões de anos"
+    },
+    "b": {
+      "name": "O universo",
+      "value": "13,8 bilhões de anos"
+    },
+    "how": "A Terra e o Sol se formaram cerca de 9 bilhões de anos após o Big Bang.",
+    "show": "cerca de 3"
+  },
+  "peregrine": {
+    "q": "Quantas vezes mais rápido é um falcão peregrino em mergulho do que Usain Bolt em velocidade máxima?",
+    "a": {
+      "name": "Usain Bolt",
+      "value": "44,7 km/h"
+    },
+    "b": {
+      "name": "Falcão peregrino",
+      "value": "320 km/h"
+    },
+    "how": "Mergulhando sobre sua presa. O animal mais rápido da Terra.",
+    "show": "cerca de 7"
+  },
+  "lastsupper": {
+    "q": "Quantas Mona Lisas seriam necessárias para cobrir a Última Ceia de Leonardo?",
+    "a": {
+      "name": "Mona Lisa",
+      "value": "77 × 53 cm"
+    },
+    "b": {
+      "name": "A Última Ceia",
+      "value": "4,6 × 8,8 m"
+    },
+    "how": "Ambos de Leonardo da Vinci. A Última Ceia está pintada em uma parede de Milão.",
+    "show": "cerca de 99"
+  },
+  "cokesugar": {
+    "q": "Quantas colheres de chá de açúcar equivalem ao açúcar de uma lata de Coca-Cola?",
+    "a": {
+      "name": "Colher de chá de açúcar",
+      "value": "4 g"
+    },
+    "b": {
+      "name": "Lata de Coca-Cola",
+      "value": "39 g"
+    },
+    "how": "Uma lata de 355 ml.",
+    "show": "cerca de 10"
+  },
+  "whaleheart": {
+    "q": "Quantas vezes mais pesado é o coração de uma baleia azul que o seu?",
+    "a": {
+      "name": "Seu coração",
+      "value": "cerca de 300 g"
+    },
+    "b": {
+      "name": "Coração de baleia azul",
+      "value": "cerca de 180 kg"
+    },
+    "how": "Num mergulho profundo, pode diminuir para duas batidas por minuto.",
+    "show": "cerca de 600"
+  },
+  "eiffel": {
+    "q": "Quantas vezes a Torre Eiffel é mais alta que a Estátua da Liberdade?",
+    "a": {
+      "name": "Estátua da Liberdade",
+      "value": "93 metros"
+    },
+    "b": {
+      "name": "Torre Eiffel",
+      "value": "330 metros"
+    },
+    "how": "Do chão à tocha, com pedestal incluído. A empresa de Eiffel também construiu a estrutura de ferro da estátua.",
+    "show": "cerca de 3,5"
+  },
+  "islands": {
+    "q": "Quantas vezes mais ilhas a Suécia tem do que a Indonésia?",
+    "a": {
+      "name": "Indonésia",
+      "value": "17.380"
+    },
+    "b": {
+      "name": "Suécia",
+      "value": "267.570"
+    },
+    "how": "A Suécia conta todas as ilhotas, mesmo em lagos: cerca de 6 em cada 10 das suas ilhas estão em lagos e rios.",
+    "show": "cerca de 15"
+  },
+  "dognose": {
+    "q": "Quantas vezes mais receptores de cheiro o nariz de um cachorro tem do que o seu?",
+    "a": {
+      "name": "Seu nariz",
+      "value": "cerca de 6 milhões"
+    },
+    "b": {
+      "name": "O nariz de um cachorro",
+      "value": "até 300 milhões"
+    },
+    "how": "E a parte do cérebro que lê cheiros também é muito maior.",
+    "show": "cerca de 50"
+  },
+  "ostrich": {
+    "q": "Quantos ovos de galinha pesam tanto quanto um ovo de avestruz?",
+    "a": {
+      "name": "Ovo de galinha",
+      "value": "cerca de 58 g"
+    },
+    "b": {
+      "name": "Ovo de avestruz",
+      "value": "cerca de 1,4 kg"
+    },
+    "how": "O maior ovo de qualquer ave viva.",
+    "show": "cerca de 24"
+  },
+  "sunlight": {
+    "q": "Quantas vezes mais a luz solar leva para chegar até nós do que a luz da lua?",
+    "a": {
+      "name": "Luar",
+      "value": "1,3 segundos"
+    },
+    "b": {
+      "name": "Luz solar",
+      "value": "8 minutos 19 segundos"
+    },
+    "how": "A luz percorre quase 300.000 km a cada segundo.",
+    "show": "cerca de 390"
+  },
+  "nails": {
+    "q": "Quantas vezes mais rápido suas unhas crescem do que as dos pés?",
+    "a": {
+      "name": "Unhas dos pés",
+      "value": "1,6 mm por mês"
+    },
+    "b": {
+      "name": "Unhas das mãos",
+      "value": "3,5 mm por mês"
+    },
+    "how": "Uma unha da mão perdida volta a crescer em cerca de 6 meses. A unha do pé leva mais de um ano.",
+    "show": "cerca de 2"
+  },
+  "trench": {
+    "q": "Quantos Burj Khalifas empilhados alcançariam o ponto mais profundo do oceano?",
+    "a": {
+      "name": "Burj Khalifa",
+      "value": "828 metros"
+    },
+    "b": {
+      "name": "Ponto mais profundo do oceano",
+      "value": "10.935 m"
+    },
+    "how": "Challenger Deep, na Fossa das Marianas.",
+    "show": "cerca de 13"
+  },
+  "methuselah": {
+    "q": "Quantas vezes mais velha é a árvore mais antiga conhecida do que a pessoa mais velha de todos os tempos?",
+    "a": {
+      "name": "Pessoa mais velha",
+      "value": "122 anos"
+    },
+    "b": {
+      "name": "Árvore mais antiga conhecida",
+      "value": "cerca de 4.850 anos"
+    },
+    "how": "Matusalém, um pinheiro bristlecone na Califórnia. O Serviço Florestal ainda não disse exatamente onde está.",
+    "show": "cerca de 40"
+  },
+  "floppy": {
+    "q": "Quantos disquetes seriam necessários para conter um CD?",
+    "a": {
+      "name": "Disquete",
+      "value": "1,44 MB"
+    },
+    "b": {
+      "name": "CD",
+      "value": "700 MB"
+    },
+    "how": "O disquete permanece como o ícone Salvar."
+  },
+  "eel": {
+    "q": "Quantas vezes mais voltagem uma enguia elétrica pode descarregar do que uma tomada de parede dos EUA?",
+    "a": {
+      "name": "Tomada de parede dos EUA",
+      "value": "120 V"
+    },
+    "b": {
+      "name": "Enguia elétrica",
+      "value": "860 V"
+    },
+    "how": "Um registro de uma espécie descrita em 2019.",
+    "show": "cerca de 7"
+  },
+  "lightning": {
+    "q": "Quantas vezes mais quente é um raio do que a superfície do Sol?",
+    "a": {
+      "name": "Superfície do Sol",
+      "value": "cerca de 5.500 °C"
+    },
+    "b": {
+      "name": "Relâmpago",
+      "value": "até 28.000 °C"
+    },
+    "how": "Aquece o ar tão rápido que o ar explode: isso é um trovão.",
+    "show": "cerca de 5"
+  },
+  "jupiter": {
+    "q": "Quantas Terras lado a lado abrangeriam Júpiter?",
+    "a": {
+      "name": "Terra",
+      "value": "12.742 quilômetros"
+    },
+    "b": {
+      "name": "Júpiter",
+      "value": "139.820 quilômetros"
+    },
+    "how": "Dentro dele caberiam cerca de 1.300 Terras.",
+    "show": "cerca de 11"
+  },
+  "beetles": {
+    "q": "Quantas espécies de besouros foram nomeadas para cada espécie de mamífero?",
+    "a": {
+      "name": "Espécies de mamíferos",
+      "value": "cerca de 6.500"
+    },
+    "b": {
+      "name": "Espécies de besouros",
+      "value": "cerca de 400.000"
+    },
+    "how": "Cerca de um quarto de todas as espécies animais nomeadas até agora.",
+    "show": "cerca de 60"
+  },
+  "calf": {
+    "q": "Quantas vezes mais rápido um filhote de baleia azul ganha peso do que um bebê humano?",
+    "a": {
+      "name": "Bebê humano",
+      "value": "cerca de 30 g por dia"
+    },
+    "b": {
+      "name": "Filhote de baleia azul",
+      "value": "cerca de 90 kg por dia"
+    },
+    "how": "A mãe dele produz cerca de 200 kg de leite por dia.",
+    "show": "cerca de 3.000"
+  },
+  "vatican": {
+    "q": "Quantas Cidades do Vaticano caberiam no Central Park de Nova York?",
+    "a": {
+      "name": "Cidade do Vaticano",
+      "value": "0,49 km²"
+    },
+    "b": {
+      "name": "Central Park",
+      "value": "3,41 km²"
+    },
+    "how": "O menor país do mundo.",
+    "show": "cerca de 7"
+  },
+  "trex": {
+    "q": "Quantas vezes mais atrás no tempo o Estegossauro viveu do que o T. rex?",
+    "a": {
+      "name": "T. rex",
+      "value": "67 milhões de anos atrás"
+    },
+    "b": {
+      "name": "Estegossauro",
+      "value": "150 milhões de anos atrás"
+    },
+    "how": "O T. rex viveu mais próximo de nós do que do Estegossauro.",
+    "show": "cerca de 2,2"
+  },
+  "angel": {
+    "q": "Quantas vezes mais alta é a cachoeira mais alta do mundo do que as Cataratas do Niágara?",
+    "a": {
+      "name": "Cataratas do Niágara",
+      "value": "57 metros"
+    },
+    "b": {
+      "name": "Salto Ángel",
+      "value": "979 m"
+    },
+    "how": "Salto Ángel, na Venezuela. Grande parte da água se transforma em névoa antes de tocar o solo.",
+    "show": "cerca de 17"
+  },
+  "potter": {
+    "q": "Quantos dias de conversa seriam necessários para dizer cada palavra dos livros de Harry Potter?",
+    "a": {
+      "name": "Palavras que você diz em um dia",
+      "value": "cerca de 16.000"
+    },
+    "b": {
+      "name": "Todos os sete livros",
+      "value": "1,08 milhão de palavras"
+    },
+    "how": "De um estudo que registrou pessoas ao longo de seus dias.",
+    "show": "cerca de 68"
+  },
+  "voyager": {
+    "q": "Quantas vezes mais rápido que um carro na rodovia a Voyager 1 está voando?",
+    "a": {
+      "name": "Carro na rodovia",
+      "value": "100 km/h"
+    },
+    "b": {
+      "name": "Voyager 1",
+      "value": "cerca de 61.000 km/h"
+    },
+    "how": "Lançado em 1977, é a coisa mais distante que as pessoas já fizeram.",
+    "show": "cerca de 610"
+  },
+  "chaser": {
+    "q": "Quantas vezes mais palavras o Chaser, o border collie, conhecia do que um cachorro típico?",
+    "a": {
+      "name": "Um cachorro típico",
+      "value": "cerca de 89 palavras"
+    },
+    "b": {
+      "name": "Chaser",
+      "value": "1.022 palavras"
+    },
+    "how": "Ela conseguia buscar qualquer um dos 1.022 brinquedos pelo nome. Os cães típicos conhecem de 15 a 215 palavras.",
+    "show": "cerca de 11"
+  },
+  "earthspeed": {
+    "q": "Quantas vezes mais rápido a Terra orbita o Sol do que a Estação Espacial orbita a Terra?",
+    "a": {
+      "name": "Estação Espacial",
+      "value": "cerca de 28.000 km/h"
+    },
+    "b": {
+      "name": "Terra",
+      "value": "cerca de 107.000 km/h"
+    },
+    "how": "Cerca de 30 km a cada segundo e você não sente nada.",
+    "show": "cerca de 3,9"
+  },
+  "hundredyears": {
+    "q": "Quantas vezes mais durou a Guerra dos Cem Anos do que a Segunda Guerra Mundial?",
+    "a": {
+      "name": "Segunda Guerra Mundial",
+      "value": "6 anos"
+    },
+    "b": {
+      "name": "Guerra dos Cem Anos",
+      "value": "116 anos"
+    },
+    "how": "Inglaterra contra França, de 1337 a 1453.",
+    "show": "cerca de 19"
+  },
+  "scallop": {
+    "q": "Quantas vezes mais olhos uma vieira pode ter do que você?",
+    "a": {
+      "name": "Você",
+      "value": "2 olhos"
+    },
+    "b": {
+      "name": "Uma vieira",
+      "value": "até 200 olhos"
+    },
+    "how": "Olhos minúsculos alinham-se na borda de sua concha, cada um com um espelho dentro.",
+    "show": "até 100"
+  },
+  "trees": {
+    "q": "Quantas árvores existem para cada pessoa na Terra?",
+    "a": {
+      "name": "Pessoas",
+      "value": "8,3 bilhões"
+    },
+    "b": {
+      "name": "Árvores",
+      "value": "cerca de 3 trilhões"
+    },
+    "how": "Contado a partir de imagens de satélite e levantamentos terrestres em 2015.",
+    "show": "cerca de 370"
+  },
+  "bigmac": {
+    "q": "Quantas maçãs têm tantas calorias quanto um Big Mac?",
+    "a": {
+      "name": "Uma maçã",
+      "value": "95 kcal"
+    },
+    "b": {
+      "name": "Um Big Mac",
+      "value": "580 kcal"
+    },
+    "how": "Uma maçã média.",
+    "show": "cerca de 6"
+  },
+  "penny": {
+    "q": "Quantas vezes mais custou fabricar um centavo dos EUA do que ele valia?",
+    "a": {
+      "name": "Um centavo",
+      "value": "1 centavo"
+    },
+    "b": {
+      "name": "Fabricar um",
+      "value": "3,7 centavos"
+    },
+    "how": "Em 2024. Os EUA pararam de fabricar centavos em 2025.",
+    "show": "cerca de 3,7"
+  },
+  "moonjump": {
+    "q": "Quantas vezes mais alto você poderia pular na Lua do que na Terra?",
+    "a": {
+      "name": "Pulo na Terra",
+      "value": "50 centímetros"
+    },
+    "b": {
+      "name": "O mesmo salto na Lua",
+      "value": "cerca de 3 metros"
+    },
+    "how": "A Lua puxa cerca de um sexto da força. Traje espacial não incluído.",
+    "show": "cerca de 6"
+  },
+  "russia": {
+    "q": "Quantos Reinos Unidos caberiam na Rússia?",
+    "a": {
+      "name": "Reino Unido",
+      "value": "243.610 km²"
+    },
+    "b": {
+      "name": "Rússia",
+      "value": "17,1 milhões de km²"
+    },
+    "how": "A Rússia abrange 11 fusos horários.",
+    "show": "cerca de 70"
+  },
+  "bamboo": {
+    "q": "Quantas vezes mais rápido o bambu pode crescer do que o seu cabelo?",
+    "a": {
+      "name": "Seu cabelo",
+      "value": "cerca de 0,4 mm por dia"
+    },
+    "b": {
+      "name": "Bambu",
+      "value": "até 91 cm por dia"
+    },
+    "how": "Algumas espécies. Você quase conseguiria vê-lo crescer.",
+    "show": "cerca de 2.300"
+  },
+  "nazare": {
+    "q": "Quantas pessoas empilhadas corresponderiam à maior onda já surfada?",
+    "a": {
+      "name": "Uma pessoa",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Maior onda surfada",
+      "value": "26,2 m"
+    },
+    "how": "Sebastian Steudtner, na Nazaré, em Portugal, em 2020.",
+    "show": "cerca de 15"
+  },
+  "bees": {
+    "q": "Quantas vezes mais rápido uma abelha bate as asas do que um beija-flor?",
+    "a": {
+      "name": "Beija-flor",
+      "value": "cerca de 53 por segundo"
+    },
+    "b": {
+      "name": "Abelha",
+      "value": "cerca de 230 por segundo"
+    },
+    "how": "Contra um beija-flor de garganta rubi. A batida rápida é o zumbido.",
+    "show": "cerca de 4,3"
+  },
+  "everlived": {
+    "q": "Quantas pessoas já viveram para cada pessoa viva hoje?",
+    "a": {
+      "name": "Vivos hoje",
+      "value": "8,3 bilhões"
+    },
+    "b": {
+      "name": "Já viveram",
+      "value": "cerca de 117 bilhões"
+    },
+    "how": "Uma estimativa do Population Reference Bureau.",
+    "show": "cerca de 14"
+  },
+  "writing": {
+    "q": "Quantas vezes mais existiram os humanos do que a escrita?",
+    "a": {
+      "name": "Escrita",
+      "value": "cerca de 5.200 anos"
+    },
+    "b": {
+      "name": "Humanos",
+      "value": "cerca de 300.000 anos"
+    },
+    "how": "A escrita mais antiga vem da Mesopotâmia, cerca de 3.200 a.C.",
+    "show": "cerca de 58"
+  },
+  "kola": {
+    "q": "Quantas vezes mais profundo é o centro da Terra do que o buraco mais profundo já perfurado?",
+    "a": {
+      "name": "Buraco mais profundo",
+      "value": "12,3 quilômetros"
+    },
+    "b": {
+      "name": "Centro da Terra",
+      "value": "6.371 quilômetros"
+    },
+    "how": "O Poço Superprofundo de Kola, na Rússia. Tem apenas 23 cm de largura.",
+    "show": "cerca de 520"
+  },
+  "led": {
+    "q": "Quantas vezes mais dura uma lâmpada LED do que uma lâmpada incandescente antiga?",
+    "a": {
+      "name": "Lâmpada incandescente",
+      "value": "1.000 horas"
+    },
+    "b": {
+      "name": "Lâmpada LED",
+      "value": "até 25.000 horas"
+    },
+    "how": "E utiliza 75 a 90% menos energia.",
+    "show": "até 25"
+  },
+  "concorde": {
+    "q": "Quantas vezes mais rápido que um jato de passageiros normal o Concorde voou?",
+    "a": {
+      "name": "Jato de passageiros",
+      "value": "cerca de 900 km/h"
+    },
+    "b": {
+      "name": "Concorde",
+      "value": "cerca de 2.180 km/h"
+    },
+    "how": "Londres a Nova York em cerca de 3,5 horas. Foi aposentado em 2003.",
+    "show": "cerca de 2,4"
+  },
+  "africa": {
+    "q": "Quantas Groenlândias caberiam na África?",
+    "a": {
+      "name": "Groenlândia",
+      "value": "2,17 milhões de km²"
+    },
+    "b": {
+      "name": "África",
+      "value": "30,4 milhões de km²"
+    },
+    "how": "A maioria dos mapas-múndi se estende até o extremo norte, por isso parecem ter aproximadamente o mesmo tamanho.",
+    "show": "cerca de 14"
+  },
+  "medal": {
+    "q": "Quantas vezes mais pesada é uma medalha de ouro olímpica do que o ouro nela contido?",
+    "a": {
+      "name": "O ouro nela",
+      "value": "6 g"
+    },
+    "b": {
+      "name": "Medalha de ouro",
+      "value": "529 g"
+    },
+    "how": "É principalmente prata, com pelo menos 6 g de ouro no topo. Paris 2024.",
+    "show": "cerca de 88"
+  },
+  "millipede": {
+    "q": "Quantas vezes mais pernas tem o milípede mais pernalto do que você?",
+    "a": {
+      "name": "Você",
+      "value": "2 pernas"
+    },
+    "b": {
+      "name": "Milípede mais pernalto",
+      "value": "1.306 pernas"
+    },
+    "how": "Encontrado a 60 m de profundidade na Austrália Ocidental e descrito em 2021."
+  },
+  "hairblood": {
+    "q": "Quantos glóbulos vermelhos lado a lado abrangeriam a largura de um fio de cabelo?",
+    "a": {
+      "name": "Glóbulo vermelho",
+      "value": "cerca de 7,5 µm"
+    },
+    "b": {
+      "name": "Um cabelo",
+      "value": "cerca de 75 µm"
+    },
+    "how": "Os cabelos variam muito, de cerca de 20 a 180 µm.",
+    "show": "cerca de 10"
+  },
+  "greenland": {
+    "q": "Quantas vezes mais um tubarão da Groenlândia pode viver do que a pessoa mais velha de todos os tempos?",
+    "a": {
+      "name": "Pessoa mais velha",
+      "value": "122 anos"
+    },
+    "b": {
+      "name": "Tubarão da Groenlândia",
+      "value": "cerca de 400 anos"
+    },
+    "how": "Datado pelas lentes dos olhos: o mais antigo entre 272 e 512 anos.",
+    "show": "cerca de 3,3"
+  },
+  "rain": {
+    "q": "Quantas vezes mais chuva cai por ano na cidade mais chuvosa do planeta do que em Londres?",
+    "a": {
+      "name": "Londres",
+      "value": "cerca de 600 milímetros"
+    },
+    "b": {
+      "name": "Mawsynram",
+      "value": "cerca de 11.900 mm"
+    },
+    "how": "Na Índia. A maior parte cai durante as monções.",
+    "show": "cerca de 20"
+  },
+  "languages": {
+    "q": "Quantas línguas são faladas por país no mundo?",
+    "a": {
+      "name": "Países",
+      "value": "195"
+    },
+    "b": {
+      "name": "Línguas",
+      "value": "cerca de 7.170"
+    },
+    "how": "Só Papua Nova Guiné tem mais de 800.",
+    "show": "cerca de 37"
+  },
+  "cullinan": {
+    "q": "Quantas vezes mais pesado foi o maior diamante-gema já encontrado do que um diamante de um quilate?",
+    "a": {
+      "name": "Diamante de um quilate",
+      "value": "1 quilate"
+    },
+    "b": {
+      "name": "O Cullinan",
+      "value": "3.106 quilates"
+    },
+    "how": "Encontrado na África do Sul em 1905. Suas duas maiores pedras lapidadas estão nas Joias da Coroa Britânica."
+  },
+  "karman": {
+    "q": "Quantos Everests empilhados alcançariam o limite do espaço?",
+    "a": {
+      "name": "Monte Everest",
+      "value": "8.849 m"
+    },
+    "b": {
+      "name": "Limite do espaço",
+      "value": "100 km"
+    },
+    "how": "A linha de Kármán, onde se diz que o espaço começa.",
+    "show": "cerca de 11"
+  },
+  "sound": {
+    "q": "Quantas vezes mais rápido o som viaja pela água do que pelo ar?",
+    "a": {
+      "name": "Pelo ar",
+      "value": "343 m/s"
+    },
+    "b": {
+      "name": "Através da água",
+      "value": "cerca de 1.480 m/s"
+    },
+    "how": "Através do aço é ainda mais rápido, cerca de 5.900 m/s.",
+    "show": "cerca de 4,3"
+  },
+  "bones": {
+    "q": "Quantas vezes mais ossos existem em todo o seu corpo do que em uma mão?",
+    "a": {
+      "name": "Uma mão",
+      "value": "27 ossos"
+    },
+    "b": {
+      "name": "Corpo inteiro",
+      "value": "206 ossos"
+    },
+    "how": "Suas mãos e pés seguram mais da metade deles.",
+    "show": "cerca de 7,6"
+  },
+  "neptune": {
+    "q": "Quantos anos terrestres Netuno leva para dar uma volta ao redor do Sol?",
+    "a": {
+      "name": "Ano terrestre",
+      "value": "1 ano"
+    },
+    "b": {
+      "name": "Ano de Netuno",
+      "value": "165 anos"
+    },
+    "how": "Terminou a sua primeira volta desde a sua descoberta em 2011.",
+    "show": "cerca de 165"
+  },
+  "cloud": {
+    "q": "Quantos carros pesariam tanto quanto uma nuvem branca e fofa?",
+    "a": {
+      "name": "Um carro",
+      "value": "cerca de 1,5 toneladas"
+    },
+    "b": {
+      "name": "Uma nuvem cúmulo",
+      "value": "cerca de 500 toneladas"
+    },
+    "how": "Sua água está espalhada por cerca de um quilômetro cúbico de ar.",
+    "show": "cerca de 330"
+  },
+  "tallestdog": {
+    "q": "Quantas vezes mais alto era o cachorro mais alto de todos os tempos do que o menor cachorro vivo?",
+    "a": {
+      "name": "Menor cachorro",
+      "value": "9,1 centímetros"
+    },
+    "b": {
+      "name": "Cachorro mais alto de todos os tempos",
+      "value": "1,12 m"
+    },
+    "how": "Pearl, uma chihuahua, e Zeus, um dogue alemão. Medidos na altura do ombro.",
+    "show": "cerca de 12"
+  },
+  "olympus": {
+    "q": "Quantas vezes mais alto é o Olympus Mons, em Marte, do que o Monte Everest?",
+    "a": {
+      "name": "Monte Everest",
+      "value": "8.849 m"
+    },
+    "b": {
+      "name": "Olympus Mons",
+      "value": "cerca de 21.900 m"
+    },
+    "how": "Um vulcão quase tão largo quanto o Arizona.",
+    "show": "cerca de 2,5"
+  },
+  "beaked": {
+    "q": "Quantas vezes mais fundo uma baleia de bico de Cuvier pode mergulhar do que o mergulhador autônomo mais profundo?",
+    "a": {
+      "name": "Mergulho autônomo mais profundo",
+      "value": "332 metros"
+    },
+    "b": {
+      "name": "Baleia de bico de Cuvier",
+      "value": "2.992 m"
+    },
+    "how": "Ela pode prender a respiração por mais de três horas e meia.",
+    "show": "cerca de 9"
+  },
+  "walkjet": {
+    "q": "Quantas vezes mais rápido é um jato de passageiros do que caminhar?",
+    "a": {
+      "name": "Caminhando",
+      "value": "5 km/h"
+    },
+    "b": {
+      "name": "Jato de passageiros",
+      "value": "cerca de 900 km/h"
+    },
+    "how": "Um voo de 10 horas levaria cerca de 75 dias a pé, sem parar.",
+    "show": "cerca de 180"
+  },
+  "sunmoon": {
+    "q": "Quantas vezes mais largo é o Sol do que a Lua?",
+    "a": {
+      "name": "A Lua",
+      "value": "3.475 quilômetros"
+    },
+    "b": {
+      "name": "O Sol",
+      "value": "1,39 milhão de km"
+    },
+    "how": "Também está cerca de 400 vezes mais distante, então em um eclipse eles parecem do mesmo tamanho.",
+    "show": "cerca de 400"
+  },
+  "gold": {
+    "q": "Quantas vezes mais pesado é o ouro do que a mesma quantidade de água?",
+    "a": {
+      "name": "Um litro de água",
+      "value": "1 kg"
+    },
+    "b": {
+      "name": "Um litro de ouro",
+      "value": "19,3 kg"
+    },
+    "how": "Apenas alguns metais são mais densos, como a platina e o ósmio."
+  },
+  "goldengate": {
+    "q": "Quantas voltas ao redor da Terra daria o fio dos cabos da Ponte Golden Gate?",
+    "a": {
+      "name": "Uma vez ao redor da Terra",
+      "value": "40.075 quilômetros"
+    },
+    "b": {
+      "name": "Fio dos cabos",
+      "value": "cerca de 129.000 km"
+    },
+    "how": "Cada um dos seus dois cabos principais é composto por 27.572 fios.",
+    "show": "cerca de 3,2"
+  },
+  "bullettrain": {
+    "q": "Quantas vezes mais rápido é um trem-bala japonês do que um ciclista?",
+    "a": {
+      "name": "Ciclista",
+      "value": "cerca de 20 km/h"
+    },
+    "b": {
+      "name": "Trem-bala",
+      "value": "320 km/h"
+    },
+    "how": "Sua velocidade máxima em serviço, no Tōhoku Shinkansen.",
+    "show": "cerca de 16"
+  },
+  "superbowl": {
+    "q": "Quantas vezes mais custou um anúncio do Super Bowl em 2025 do que em 1967?",
+    "a": {
+      "name": "Anúncio do Super Bowl, 1967",
+      "value": "cerca de US$ 40.000"
+    },
+    "b": {
+      "name": "Anúncio do Super Bowl, 2025",
+      "value": "cerca de US$ 8 milhões"
+    },
+    "how": "Preços do dia, não corrigidos pela inflação.",
+    "show": "cerca de 200"
+  },
+  "dinoreign": {
+    "q": "Quantas vezes mais os dinossauros vagaram pela Terra do que a nossa espécie existiu?",
+    "a": {
+      "name": "Nossa espécie até agora",
+      "value": "cerca de 300.000 anos"
+    },
+    "b": {
+      "name": "Dinossauros",
+      "value": "165 milhões de anos"
+    },
+    "how": "De cerca de 233 a 66 milhões de anos atrás. Os pássaros são os dinossauros que sobreviveram.",
+    "show": "cerca de 550"
+  },
+  "evbattery": {
+    "q": "Quantas baterias de celular seriam necessárias para igualar a capacidade da bateria de um carro elétrico?",
+    "a": {
+      "name": "Bateria de celular",
+      "value": "cerca de 15 Wh"
+    },
+    "b": {
+      "name": "Bateria de carro elétrico",
+      "value": "cerca de 75 kWh"
+    },
+    "how": "Um carro elétrico de tamanho médio. Os pequenos comportam cerca de metade disso.",
+    "show": "cerca de 5.000"
+  },
+  "chickens": {
+    "q": "Quantas galinhas existem vivas para cada pessoa na Terra?",
+    "a": {
+      "name": "Pessoas",
+      "value": "8,3 bilhões"
+    },
+    "b": {
+      "name": "Galinhas",
+      "value": "cerca de 26,5 bilhões"
+    },
+    "how": "A ave mais comum do mundo, de longe.",
+    "show": "cerca de 3,2"
+  },
+  "parker": {
+    "q": "Quantas vezes mais rápido que a Estação Espacial a Sonda Solar Parker voou?",
+    "a": {
+      "name": "Estação Espacial",
+      "value": "cerca de 28.000 km/h"
+    },
+    "b": {
+      "name": "Sonda Solar Parker",
+      "value": "cerca de 692.000 km/h"
+    },
+    "how": "O objeto mais rápido já construído, ao passar pelo Sol em 2024.",
+    "show": "cerca de 25"
+  },
+  "tour": {
+    "q": "Quantas maratonas dura o Tour de France?",
+    "a": {
+      "name": "Uma maratona",
+      "value": "42,2 quilômetros"
+    },
+    "b": {
+      "name": "Tour de France",
+      "value": "cerca de 3.300 km"
+    },
+    "how": "Percorrido em 21 etapas ao longo de 23 dias.",
+    "show": "cerca de 78"
+  },
+  "airwater": {
+    "q": "Quantas vezes mais pesada é a água do que a mesma quantidade de ar?",
+    "a": {
+      "name": "Um litro de ar",
+      "value": "cerca de 1,2 g"
+    },
+    "b": {
+      "name": "Um litro de água",
+      "value": "1 kg"
+    },
+    "how": "Ao nível do mar e à temperatura ambiente.",
+    "show": "cerca de 830"
+  },
+  "birds": {
+    "q": "Quantas vezes mais alto é um avestruz do que o comprimento do menor pássaro?",
+    "a": {
+      "name": "Beija-flor abelha",
+      "value": "cerca de 5,5 centímetros"
+    },
+    "b": {
+      "name": "Avestruz",
+      "value": "até 2,8 m"
+    },
+    "how": "O beija-flor abelha, de Cuba, pesa cerca de 2 gramas.",
+    "show": "cerca de 50"
+  },
+  "tallshort": {
+    "q": "Quantas vezes mais alto era o homem mais alto de todos os tempos do que o mais baixo?",
+    "a": {
+      "name": "Homem mais baixo",
+      "value": "54,6 centímetros"
+    },
+    "b": {
+      "name": "Homem mais alto",
+      "value": "272 centímetros"
+    },
+    "how": "Chandra Bahadur Dangi e Robert Wadlow, os homens mais baixos e mais altos já registrados.",
+    "show": "cerca de 5"
+  },
+  "saltwater": {
+    "q": "Quantas vezes mais água salgada existe na Terra do que água doce?",
+    "a": {
+      "name": "Água doce",
+      "value": "2,5%"
+    },
+    "b": {
+      "name": "Água salgada",
+      "value": "97,5%"
+    },
+    "how": "E a maior parte da água doce está congelada em calotas polares e geleiras."
+  },
+  "moonvsiss": {
+    "q": "Quantas vezes mais longe está a Lua do que a Estação Espacial?",
+    "a": {
+      "name": "Estação Espacial",
+      "value": "cerca de 420 km acima"
+    },
+    "b": {
+      "name": "A Lua",
+      "value": "384.400 km"
+    },
+    "how": "Reduza a Terra para uma bola de basquete: a Estação está a 8 mm acima e a Lua está a 7 m de distância.",
+    "show": "cerca de 900"
+  },
+  "wright": {
+    "q": "Quantas vezes mais longo é o voo mais longo de hoje do que o primeiro dos irmãos Wright?",
+    "a": {
+      "name": "Primeiro voo, 1903",
+      "value": "12 segundos"
+    },
+    "b": {
+      "name": "Voo mais longo hoje",
+      "value": "cerca de 19 horas"
+    },
+    "how": "O voo de 1903 percorreu 37 m. O de hoje vai de Nova York a Cingapura.",
+    "show": "cerca de 5.700"
+  },
+  "people1800": {
+    "q": "Quantas vezes mais pessoas estão vivas agora do que em 1800?",
+    "a": {
+      "name": "Em 1800",
+      "value": "cerca de 1 bilhão"
+    },
+    "b": {
+      "name": "Hoje",
+      "value": "cerca de 8,3 bilhões"
+    },
+    "how": "Foi necessária toda a história para chegar a 1 bilhão e cerca de 220 anos para adicionar mais 7 bilhões.",
+    "show": "cerca de 8"
+  }
+}

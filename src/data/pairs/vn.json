@@ -1,0 +1,1099 @@
+{
+  "coffee": {
+    "q": "Một tách cà phê chứa lượng caffeine gấp bao nhiêu lần một lon Coca?",
+    "a": {
+      "name": "Lon Coca",
+      "value": "34 mg"
+    },
+    "b": {
+      "name": "Tách cà phê",
+      "value": "khoảng 95 mg"
+    },
+    "how": "Một tách cà phê pha 8 oz so với một lon 12 oz.",
+    "show": "khoảng 2,8"
+  },
+  "pyramid": {
+    "q": "Kim tự tháp Lớn lâu đời hơn Hoa Kỳ bao nhiêu lần?",
+    "a": {
+      "name": "Hoa Kỳ",
+      "value": "250 năm"
+    },
+    "b": {
+      "name": "Kim tự tháp Lớn",
+      "value": "khoảng 4.600 năm"
+    },
+    "how": "Được xây dựng vào khoảng năm 2560 TCN. Hoa Kỳ tuyên bố độc lập năm 1776.",
+    "show": "khoảng 18"
+  },
+  "moongap": {
+    "q": "Có bao nhiêu Trái Đất có thể xếp vừa vào khoảng cách giữa Trái Đất và Mặt Trăng?",
+    "a": {
+      "name": "Trái Đất",
+      "value": "đường kính 12.742 km"
+    },
+    "b": {
+      "name": "Khoảng cách tới Mặt Trăng",
+      "value": "384.400 km"
+    },
+    "how": "Đặt cạnh nhau, khoảng 30 Trái Đất xếp lại bằng khoảng cách trung bình giữa hai thiên thể.",
+    "show": "khoảng 30"
+  },
+  "venus": {
+    "q": "Sao Kim quay một vòng quanh trục mất thời gian gấp bao nhiêu lần Trái Đất?",
+    "a": {
+      "name": "Trái Đất",
+      "value": "1 ngày"
+    },
+    "b": {
+      "name": "Sao Kim",
+      "value": "243 ngày"
+    },
+    "how": "Nó quay chậm đến mức một năm trên hành tinh này còn ngắn hơn một vòng tự quay."
+  },
+  "burj": {
+    "q": "Cần bao nhiêu người xếp chồng từ đầu đến chân mới chạm tới đỉnh tháp Burj Khalifa?",
+    "a": {
+      "name": "Một người",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Burj Khalifa",
+      "value": "828 m"
+    },
+    "how": "Tòa nhà cao nhất thế giới, tại Dubai.",
+    "show": "khoảng 490"
+  },
+  "everest": {
+    "q": "Đỉnh Everest cao gấp bao nhiêu lần tháp Burj Khalifa?",
+    "a": {
+      "name": "Burj Khalifa",
+      "value": "828 m"
+    },
+    "b": {
+      "name": "Đỉnh Everest",
+      "value": "8.849 m"
+    },
+    "how": "Đỉnh Everest tính từ mực nước biển, còn tháp Burj tính từ chân tháp vốn nằm gần mực nước biển."
+  },
+  "heart": {
+    "q": "Tim của chim ruồi có thể đập nhanh gấp bao nhiêu lần tim bạn?",
+    "a": {
+      "name": "Tim bạn",
+      "value": "khoảng 70 lần/phút"
+    },
+    "b": {
+      "name": "Chim ruồi",
+      "value": "tới 1.260 lần/phút"
+    },
+    "how": "Tim người lớn lúc nghỉ ngơi so với nhịp tim nhanh nhất từng đo được ở chim ruồi.",
+    "show": "khoảng 18"
+  },
+  "sun": {
+    "q": "Mặt Trời rộng gấp bao nhiêu lần Trái Đất?",
+    "a": {
+      "name": "Trái Đất",
+      "value": "12.742 km"
+    },
+    "b": {
+      "name": "Mặt Trời",
+      "value": "1,39 triệu km"
+    },
+    "how": "Khoảng 1,3 triệu Trái Đất có thể lọt vào bên trong Mặt Trời."
+  },
+  "redwood": {
+    "q": "Cây còn sống cao nhất cao gấp bao nhiêu lần một người?",
+    "a": {
+      "name": "Một người",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Cây cao nhất",
+      "value": "116 m"
+    },
+    "how": "Hyperion, một cây hồng sam bờ biển ở California.",
+    "show": "khoảng 68"
+  },
+  "iss": {
+    "q": "Trạm Vũ trụ Quốc tế bay nhanh gấp bao nhiêu lần một máy bay chở khách?",
+    "a": {
+      "name": "Máy bay chở khách",
+      "value": "khoảng 900 km/h"
+    },
+    "b": {
+      "name": "Trạm Vũ trụ",
+      "value": "khoảng 28.000 km/h"
+    },
+    "how": "Nó quay quanh Trái Đất khoảng 90 phút một lần.",
+    "show": "khoảng 31"
+  },
+  "universe": {
+    "q": "Vũ trụ có tuổi đời gấp bao nhiêu lần Trái Đất?",
+    "a": {
+      "name": "Trái Đất",
+      "value": "4,54 tỷ năm"
+    },
+    "b": {
+      "name": "Vũ trụ",
+      "value": "13,8 tỷ năm"
+    },
+    "how": "Trái Đất và Mặt Trời hình thành khoảng 9 tỷ năm sau Vụ Nổ Lớn.",
+    "show": "khoảng 3"
+  },
+  "peregrine": {
+    "q": "Chim cắt lớn khi lao xuống nhanh gấp bao nhiêu lần tốc độ tối đa của Usain Bolt?",
+    "a": {
+      "name": "Usain Bolt",
+      "value": "44,7 km/h"
+    },
+    "b": {
+      "name": "Chim cắt lớn",
+      "value": "320 km/h"
+    },
+    "how": "Khi lao xuống bắt mồi. Động vật nhanh nhất Trái Đất.",
+    "show": "khoảng 7"
+  },
+  "lastsupper": {
+    "q": "Cần bao nhiêu bức Mona Lisa để che kín bức Bữa tối cuối cùng của Leonardo?",
+    "a": {
+      "name": "Mona Lisa",
+      "value": "77 × 53 cm"
+    },
+    "b": {
+      "name": "Bữa tối cuối cùng",
+      "value": "4,6 × 8,8 m"
+    },
+    "how": "Cả hai đều của Leonardo da Vinci. Bữa tối cuối cùng được vẽ trên một bức tường ở Milan.",
+    "show": "khoảng 99"
+  },
+  "cokesugar": {
+    "q": "Cần bao nhiêu thìa cà phê đường để bằng lượng đường trong một lon Coca?",
+    "a": {
+      "name": "Thìa cà phê đường",
+      "value": "4 g"
+    },
+    "b": {
+      "name": "Lon Coca",
+      "value": "39 g"
+    },
+    "how": "Một lon 355 ml.",
+    "show": "khoảng 10"
+  },
+  "whaleheart": {
+    "q": "Tim của cá voi xanh nặng gấp bao nhiêu lần tim bạn?",
+    "a": {
+      "name": "Tim bạn",
+      "value": "khoảng 300 g"
+    },
+    "b": {
+      "name": "Tim cá voi xanh",
+      "value": "khoảng 180 kg"
+    },
+    "how": "Khi lặn sâu, nhịp tim của nó có thể chậm lại còn hai lần mỗi phút.",
+    "show": "khoảng 600"
+  },
+  "eiffel": {
+    "q": "Tháp Eiffel cao gấp bao nhiêu lần Tượng Nữ thần Tự do?",
+    "a": {
+      "name": "Tượng Nữ thần Tự do",
+      "value": "93 m"
+    },
+    "b": {
+      "name": "Tháp Eiffel",
+      "value": "330 m"
+    },
+    "how": "Tính từ mặt đất lên đến ngọn đuốc, kể cả bệ tượng. Công ty của Eiffel cũng xây khung sắt cho bức tượng.",
+    "show": "khoảng 3,5"
+  },
+  "islands": {
+    "q": "Thụy Điển có nhiều đảo gấp bao nhiêu lần Indonesia?",
+    "a": {
+      "name": "Indonesia",
+      "value": "17.380"
+    },
+    "b": {
+      "name": "Thụy Điển",
+      "value": "267.570"
+    },
+    "how": "Thụy Điển đếm từng hòn đảo nhỏ, kể cả trong các hồ: khoảng 6 trong 10 hòn đảo của nước này nằm trong hồ và sông.",
+    "show": "khoảng 15"
+  },
+  "dognose": {
+    "q": "Mũi của một con chó có số thụ thể khứu giác gấp bao nhiêu lần mũi bạn?",
+    "a": {
+      "name": "Mũi bạn",
+      "value": "khoảng 6 triệu"
+    },
+    "b": {
+      "name": "Mũi chó",
+      "value": "tới 300 triệu"
+    },
+    "how": "Và phần não xử lý mùi hương của chó cũng lớn hơn nhiều.",
+    "show": "khoảng 50"
+  },
+  "ostrich": {
+    "q": "Bao nhiêu quả trứng gà mới nặng bằng một quả trứng đà điểu?",
+    "a": {
+      "name": "Trứng gà",
+      "value": "khoảng 58 g"
+    },
+    "b": {
+      "name": "Trứng đà điểu",
+      "value": "khoảng 1,4 kg"
+    },
+    "how": "Quả trứng lớn nhất trong tất cả các loài chim còn tồn tại.",
+    "show": "khoảng 24"
+  },
+  "sunlight": {
+    "q": "Ánh nắng Mặt Trời mất nhiều thời gian gấp bao nhiêu lần ánh trăng để đến với chúng ta?",
+    "a": {
+      "name": "Ánh trăng",
+      "value": "1,3 giây"
+    },
+    "b": {
+      "name": "Ánh nắng Mặt Trời",
+      "value": "8 phút 19 giây"
+    },
+    "how": "Ánh sáng đi được gần 300.000 km mỗi giây.",
+    "show": "khoảng 390"
+  },
+  "nails": {
+    "q": "Móng tay mọc nhanh gấp bao nhiêu lần móng chân?",
+    "a": {
+      "name": "Móng chân",
+      "value": "1,6 mm mỗi tháng"
+    },
+    "b": {
+      "name": "Móng tay",
+      "value": "3,5 mm mỗi tháng"
+    },
+    "how": "Móng tay bị mất sẽ mọc lại sau khoảng 6 tháng. Móng chân phải mất hơn một năm.",
+    "show": "khoảng 2"
+  },
+  "trench": {
+    "q": "Cần xếp chồng bao nhiêu tòa tháp Burj Khalifa để chạm tới điểm sâu nhất của đại dương?",
+    "a": {
+      "name": "Burj Khalifa",
+      "value": "828 m"
+    },
+    "b": {
+      "name": "Điểm sâu nhất của đại dương",
+      "value": "10.935 m"
+    },
+    "how": "Vực Challenger, trong rãnh Mariana.",
+    "show": "khoảng 13"
+  },
+  "methuselah": {
+    "q": "Cây đơn thân được biết đến lâu đời nhất có tuổi gấp bao nhiêu lần người sống thọ nhất trong lịch sử?",
+    "a": {
+      "name": "Người sống thọ nhất",
+      "value": "122 năm"
+    },
+    "b": {
+      "name": "Cây được biết đến lâu đời nhất",
+      "value": "khoảng 4.850 năm"
+    },
+    "how": "Methuselah, một cây thông bristlecone ở California. Sở Lâm nghiệp vẫn không tiết lộ chính xác nó mọc ở đâu.",
+    "show": "khoảng 40"
+  },
+  "floppy": {
+    "q": "Cần bao nhiêu đĩa mềm để chứa được một đĩa CD?",
+    "a": {
+      "name": "Đĩa mềm",
+      "value": "1,44 MB"
+    },
+    "b": {
+      "name": "Đĩa CD",
+      "value": "700 MB"
+    },
+    "how": "Đĩa mềm vẫn tồn tại đến ngày nay qua biểu tượng Lưu (Save)."
+  },
+  "eel": {
+    "q": "Cá chình điện có thể phóng điện áp gấp bao nhiêu lần một ổ cắm tường ở Mỹ?",
+    "a": {
+      "name": "Ổ cắm tường ở Mỹ",
+      "value": "120 V"
+    },
+    "b": {
+      "name": "Cá chình điện",
+      "value": "860 V"
+    },
+    "how": "Kỷ lục của một loài được mô tả năm 2019.",
+    "show": "khoảng 7"
+  },
+  "lightning": {
+    "q": "Tia sét nóng hơn bề mặt Mặt Trời bao nhiêu lần?",
+    "a": {
+      "name": "Bề mặt Mặt Trời",
+      "value": "khoảng 5.500 °C"
+    },
+    "b": {
+      "name": "Tia sét",
+      "value": "tới 28.000 °C"
+    },
+    "how": "Nó nung nóng không khí nhanh đến mức không khí bùng nổ ra ngoài: đó chính là tiếng sấm.",
+    "show": "khoảng 5"
+  },
+  "jupiter": {
+    "q": "Cần bao nhiêu Trái Đất xếp cạnh nhau để nối hết đường kính Sao Mộc?",
+    "a": {
+      "name": "Trái Đất",
+      "value": "12.742 km"
+    },
+    "b": {
+      "name": "Sao Mộc",
+      "value": "139.820 km"
+    },
+    "how": "Khoảng 1.300 Trái Đất có thể lọt vào bên trong Sao Mộc.",
+    "show": "khoảng 11"
+  },
+  "beetles": {
+    "q": "Cứ mỗi loài thú có bao nhiêu loài bọ cánh cứng được đặt tên?",
+    "a": {
+      "name": "Loài thú",
+      "value": "khoảng 6.500"
+    },
+    "b": {
+      "name": "Loài bọ cánh cứng",
+      "value": "khoảng 400.000"
+    },
+    "how": "Chiếm khoảng một phần tư tổng số loài động vật được đặt tên cho đến nay.",
+    "show": "khoảng 60"
+  },
+  "calf": {
+    "q": "Cá voi xanh con tăng cân nhanh gấp bao nhiêu lần em bé?",
+    "a": {
+      "name": "Em bé",
+      "value": "khoảng 30 g mỗi ngày"
+    },
+    "b": {
+      "name": "Cá voi xanh con",
+      "value": "khoảng 90 kg mỗi ngày"
+    },
+    "how": "Cá mẹ tiết ra khoảng 200 kg sữa mỗi ngày.",
+    "show": "khoảng 3.000"
+  },
+  "vatican": {
+    "q": "Có bao nhiêu Thành quốc Vatican có thể xếp vừa vào Công viên Trung tâm ở New York?",
+    "a": {
+      "name": "Thành quốc Vatican",
+      "value": "0,49 km²"
+    },
+    "b": {
+      "name": "Công viên Trung tâm",
+      "value": "3,41 km²"
+    },
+    "how": "Quốc gia nhỏ nhất thế giới.",
+    "show": "khoảng 7"
+  },
+  "trex": {
+    "q": "Khủng long Stegosaurus sống cách đây lâu hơn khủng long T. rex bao nhiêu lần?",
+    "a": {
+      "name": "T. rex",
+      "value": "67 triệu năm trước"
+    },
+    "b": {
+      "name": "Stegosaurus",
+      "value": "150 triệu năm trước"
+    },
+    "how": "T. rex sống gần thời đại chúng ta hơn là gần Stegosaurus.",
+    "show": "khoảng 2,2"
+  },
+  "angel": {
+    "q": "Thác nước cao nhất thế giới cao gấp bao nhiêu lần Thác Niagara?",
+    "a": {
+      "name": "Thác Niagara",
+      "value": "57 m"
+    },
+    "b": {
+      "name": "Thác Angel",
+      "value": "979 m"
+    },
+    "how": "Thác Angel ở Venezuela. Phần lớn dòng nước biến thành sương trước khi chạm đất.",
+    "show": "khoảng 17"
+  },
+  "potter": {
+    "q": "Bạn sẽ mất bao nhiêu ngày nói để đọc hết từng chữ trong bộ sách Harry Potter?",
+    "a": {
+      "name": "Số từ bạn nói mỗi ngày",
+      "value": "khoảng 16.000"
+    },
+    "b": {
+      "name": "Cả bảy cuốn sách",
+      "value": "1,08 triệu từ"
+    },
+    "how": "Từ một nghiên cứu ghi âm cuộc sống hằng ngày của mọi người.",
+    "show": "khoảng 68"
+  },
+  "voyager": {
+    "q": "Tàu Voyager 1 bay nhanh gấp bao nhiêu lần một chiếc ô tô trên đường cao tốc?",
+    "a": {
+      "name": "Ô tô trên đường cao tốc",
+      "value": "100 km/h"
+    },
+    "b": {
+      "name": "Voyager 1",
+      "value": "khoảng 61.000 km/h"
+    },
+    "how": "Được phóng năm 1977, nó là vật thể nhân tạo xa Trái Đất nhất từ trước đến nay.",
+    "show": "khoảng 610"
+  },
+  "chaser": {
+    "q": "Chú chó chăn cừu Border Collie tên Chaser biết nhiều từ gấp bao nhiêu lần một chú chó thông thường?",
+    "a": {
+      "name": "Một chú chó thông thường",
+      "value": "khoảng 89 từ"
+    },
+    "b": {
+      "name": "Chaser",
+      "value": "1.022 từ"
+    },
+    "how": "Nó có thể lấy bất kỳ món đồ chơi nào trong 1.022 món theo tên. Chó thông thường biết 15 đến 215 từ.",
+    "show": "khoảng 11"
+  },
+  "earthspeed": {
+    "q": "Trái Đất quay quanh Mặt Trời nhanh gấp bao nhiêu lần Trạm Vũ trụ quay quanh Trái Đất?",
+    "a": {
+      "name": "Trạm Vũ trụ",
+      "value": "khoảng 28.000 km/h"
+    },
+    "b": {
+      "name": "Trái Đất",
+      "value": "khoảng 107.000 km/h"
+    },
+    "how": "Khoảng 30 km mỗi giây, mà bạn chẳng cảm thấy gì.",
+    "show": "khoảng 3,9"
+  },
+  "hundredyears": {
+    "q": "Chiến tranh Trăm năm kéo dài lâu gấp bao nhiêu lần Chiến tranh Thế giới thứ hai?",
+    "a": {
+      "name": "Chiến tranh Thế giới thứ hai",
+      "value": "6 năm"
+    },
+    "b": {
+      "name": "Chiến tranh Trăm năm",
+      "value": "116 năm"
+    },
+    "how": "Anh đấu với Pháp, từ năm 1337 đến năm 1453.",
+    "show": "khoảng 19"
+  },
+  "scallop": {
+    "q": "Sò điệp có thể có nhiều mắt gấp bao nhiêu lần bạn?",
+    "a": {
+      "name": "Bạn",
+      "value": "2 mắt"
+    },
+    "b": {
+      "name": "Sò điệp",
+      "value": "tới 200 mắt"
+    },
+    "how": "Những con mắt nhỏ xíu xếp dọc theo mép vỏ, mỗi con có một chiếc gương bên trong.",
+    "show": "tới 100"
+  },
+  "trees": {
+    "q": "Trên Trái Đất có bao nhiêu cây cho mỗi người?",
+    "a": {
+      "name": "Người",
+      "value": "8,3 tỷ"
+    },
+    "b": {
+      "name": "Cây",
+      "value": "khoảng 3 nghìn tỷ"
+    },
+    "how": "Được đếm từ ảnh vệ tinh và khảo sát mặt đất năm 2015.",
+    "show": "khoảng 370"
+  },
+  "bigmac": {
+    "q": "Bao nhiêu quả táo mới có lượng calo bằng một chiếc Big Mac?",
+    "a": {
+      "name": "Một quả táo",
+      "value": "95 kcal"
+    },
+    "b": {
+      "name": "Một chiếc Big Mac",
+      "value": "580 kcal"
+    },
+    "how": "Một quả táo cỡ vừa.",
+    "show": "khoảng 6"
+  },
+  "penny": {
+    "q": "Chi phí làm ra một đồng xu 1 cent của Mỹ cao gấp bao nhiêu lần giá trị của nó?",
+    "a": {
+      "name": "Một đồng 1 cent",
+      "value": "1 cent"
+    },
+    "b": {
+      "name": "Chi phí làm ra",
+      "value": "3,7 cent"
+    },
+    "how": "Năm 2024. Mỹ ngừng sản xuất đồng xu 1 cent vào năm 2025.",
+    "show": "khoảng 3,7"
+  },
+  "moonjump": {
+    "q": "Trên Mặt Trăng bạn có thể nhảy cao gấp bao nhiêu lần trên Trái Đất?",
+    "a": {
+      "name": "Cú nhảy trên Trái Đất",
+      "value": "50 cm"
+    },
+    "b": {
+      "name": "Cùng cú nhảy đó trên Mặt Trăng",
+      "value": "khoảng 3 m"
+    },
+    "how": "Mặt Trăng hút yếu hơn khoảng sáu lần. Chưa tính bộ đồ phi hành gia.",
+    "show": "khoảng 6"
+  },
+  "russia": {
+    "q": "Có bao nhiêu Vương quốc Anh có thể xếp vừa vào nước Nga?",
+    "a": {
+      "name": "Vương quốc Anh",
+      "value": "243.610 km²"
+    },
+    "b": {
+      "name": "Nga",
+      "value": "17,1 triệu km²"
+    },
+    "how": "Nga trải dài qua 11 múi giờ.",
+    "show": "khoảng 70"
+  },
+  "bamboo": {
+    "q": "Tre có thể mọc nhanh gấp bao nhiêu lần tóc bạn?",
+    "a": {
+      "name": "Tóc bạn",
+      "value": "khoảng 0,4 mm mỗi ngày"
+    },
+    "b": {
+      "name": "Tre",
+      "value": "tới 91 cm mỗi ngày"
+    },
+    "how": "Ở một số loài. Bạn gần như có thể nhìn thấy nó mọc.",
+    "show": "khoảng 2.300"
+  },
+  "nazare": {
+    "q": "Cần bao nhiêu người xếp chồng mới bằng con sóng lớn nhất từng được lướt?",
+    "a": {
+      "name": "Một người",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Con sóng lớn nhất từng được lướt",
+      "value": "26,2 m"
+    },
+    "how": "Sebastian Steudtner, tại Nazaré, Bồ Đào Nha, năm 2020.",
+    "show": "khoảng 15"
+  },
+  "bees": {
+    "q": "Ong mật vỗ cánh nhanh gấp bao nhiêu lần chim ruồi?",
+    "a": {
+      "name": "Chim ruồi",
+      "value": "khoảng 53 lần/giây"
+    },
+    "b": {
+      "name": "Ong mật",
+      "value": "khoảng 230 lần/giây"
+    },
+    "how": "So với chim ruồi họng hồng. Nhịp vỗ nhanh tạo ra tiếng vo vo.",
+    "show": "khoảng 4,3"
+  },
+  "everlived": {
+    "q": "Cứ mỗi người còn sống hôm nay thì đã từng có bao nhiêu người từng sống trên Trái Đất?",
+    "a": {
+      "name": "Đang sống hôm nay",
+      "value": "8,3 tỷ"
+    },
+    "b": {
+      "name": "Đã từng sống",
+      "value": "khoảng 117 tỷ"
+    },
+    "how": "Ước tính của Cục Tham chiếu Dân số (Population Reference Bureau).",
+    "show": "khoảng 14"
+  },
+  "writing": {
+    "q": "Loài người đã tồn tại lâu gấp bao nhiêu lần chữ viết?",
+    "a": {
+      "name": "Chữ viết",
+      "value": "khoảng 5.200 năm"
+    },
+    "b": {
+      "name": "Loài người",
+      "value": "khoảng 300.000 năm"
+    },
+    "how": "Chữ viết cổ nhất đến từ Lưỡng Hà, khoảng năm 3200 TCN.",
+    "show": "khoảng 58"
+  },
+  "kola": {
+    "q": "Tâm Trái Đất sâu gấp bao nhiêu lần cái giếng sâu nhất từng được khoan?",
+    "a": {
+      "name": "Giếng sâu nhất",
+      "value": "12,3 km"
+    },
+    "b": {
+      "name": "Tâm Trái Đất",
+      "value": "6.371 km"
+    },
+    "how": "Giếng khoan siêu sâu Kola, ở Nga. Nó chỉ rộng 23 cm.",
+    "show": "khoảng 520"
+  },
+  "led": {
+    "q": "Bóng đèn LED có tuổi thọ cao gấp bao nhiêu lần bóng đèn sợi đốt cũ?",
+    "a": {
+      "name": "Bóng đèn sợi đốt",
+      "value": "1.000 giờ"
+    },
+    "b": {
+      "name": "Bóng đèn LED",
+      "value": "tới 25.000 giờ"
+    },
+    "how": "Và nó tiêu thụ ít năng lượng hơn 75 đến 90%.",
+    "show": "tới 25"
+  },
+  "concorde": {
+    "q": "Máy bay Concorde bay nhanh gấp bao nhiêu lần một máy bay chở khách thông thường?",
+    "a": {
+      "name": "Máy bay chở khách",
+      "value": "khoảng 900 km/h"
+    },
+    "b": {
+      "name": "Concorde",
+      "value": "khoảng 2.180 km/h"
+    },
+    "how": "Từ London đến New York mất khoảng 3,5 giờ. Nó ngừng hoạt động năm 2003.",
+    "show": "khoảng 2,4"
+  },
+  "africa": {
+    "q": "Có bao nhiêu Greenland có thể xếp vừa vào châu Phi?",
+    "a": {
+      "name": "Greenland",
+      "value": "2,17 triệu km²"
+    },
+    "b": {
+      "name": "Châu Phi",
+      "value": "30,4 triệu km²"
+    },
+    "how": "Hầu hết bản đồ thế giới kéo giãn vùng cực bắc, nên chúng trông có vẻ to bằng nhau.",
+    "show": "khoảng 14"
+  },
+  "medal": {
+    "q": "Huy chương vàng Olympic nặng gấp bao nhiêu lần lượng vàng trong đó?",
+    "a": {
+      "name": "Lượng vàng trong huy chương",
+      "value": "6 g"
+    },
+    "b": {
+      "name": "Huy chương vàng",
+      "value": "529 g"
+    },
+    "how": "Nó chủ yếu làm bằng bạc, với ít nhất 6 g vàng phủ bên ngoài. Paris 2024.",
+    "show": "khoảng 88"
+  },
+  "millipede": {
+    "q": "Loài cuốn chiếu nhiều chân nhất có số chân gấp bao nhiêu lần bạn?",
+    "a": {
+      "name": "Bạn",
+      "value": "2 chân"
+    },
+    "b": {
+      "name": "Cuốn chiếu nhiều chân nhất",
+      "value": "1.306 chân"
+    },
+    "how": "Được phát hiện dưới lòng đất 60 m ở Tây Úc, và được mô tả năm 2021."
+  },
+  "hairblood": {
+    "q": "Cần bao nhiêu tế bào hồng cầu xếp cạnh nhau để nối hết bề rộng của một sợi tóc?",
+    "a": {
+      "name": "Tế bào hồng cầu",
+      "value": "khoảng 7,5 µm"
+    },
+    "b": {
+      "name": "Sợi tóc",
+      "value": "khoảng 75 µm"
+    },
+    "how": "Tóc có độ dày rất khác nhau, từ khoảng 20 đến 180 µm.",
+    "show": "khoảng 10"
+  },
+  "greenland": {
+    "q": "Cá mập Greenland có thể sống lâu gấp bao nhiêu lần người sống thọ nhất trong lịch sử?",
+    "a": {
+      "name": "Người sống thọ nhất",
+      "value": "122 năm"
+    },
+    "b": {
+      "name": "Cá mập Greenland",
+      "value": "khoảng 400 năm"
+    },
+    "how": "Xác định tuổi từ thủy tinh thể mắt: con già nhất từ 272 đến 512 tuổi.",
+    "show": "khoảng 3,3"
+  },
+  "rain": {
+    "q": "Thị trấn mưa nhiều nhất thế giới mỗi năm có lượng mưa gấp bao nhiêu lần London?",
+    "a": {
+      "name": "London",
+      "value": "khoảng 600 mm"
+    },
+    "b": {
+      "name": "Mawsynram",
+      "value": "khoảng 11.900 mm"
+    },
+    "how": "Ở Ấn Độ. Phần lớn mưa rơi vào mùa gió mùa.",
+    "show": "khoảng 20"
+  },
+  "languages": {
+    "q": "Trung bình mỗi quốc gia trên thế giới có bao nhiêu ngôn ngữ được nói?",
+    "a": {
+      "name": "Quốc gia",
+      "value": "195"
+    },
+    "b": {
+      "name": "Ngôn ngữ",
+      "value": "khoảng 7.170"
+    },
+    "how": "Riêng Papua New Guinea đã có hơn 800 ngôn ngữ.",
+    "show": "khoảng 37"
+  },
+  "cullinan": {
+    "q": "Viên kim cương quý lớn nhất từng được tìm thấy nặng gấp bao nhiêu lần một viên kim cương một carat?",
+    "a": {
+      "name": "Kim cương một carat",
+      "value": "1 carat"
+    },
+    "b": {
+      "name": "Cullinan",
+      "value": "3.106 carat"
+    },
+    "how": "Được tìm thấy ở Nam Phi năm 1905. Hai viên đá cắt lớn nhất từ nó nằm trong Bộ Châu báu Vương miện Anh."
+  },
+  "karman": {
+    "q": "Cần xếp chồng bao nhiêu đỉnh Everest để chạm tới rìa vũ trụ?",
+    "a": {
+      "name": "Đỉnh Everest",
+      "value": "8.849 m"
+    },
+    "b": {
+      "name": "Rìa vũ trụ",
+      "value": "100 km"
+    },
+    "how": "Đường Kármán, nơi được coi là ranh giới bắt đầu của vũ trụ.",
+    "show": "khoảng 11"
+  },
+  "sound": {
+    "q": "Âm thanh truyền qua nước nhanh gấp bao nhiêu lần qua không khí?",
+    "a": {
+      "name": "Qua không khí",
+      "value": "343 m/s"
+    },
+    "b": {
+      "name": "Qua nước",
+      "value": "khoảng 1.480 m/s"
+    },
+    "how": "Truyền qua thép còn nhanh hơn, khoảng 5.900 m/s.",
+    "show": "khoảng 4,3"
+  },
+  "bones": {
+    "q": "Toàn bộ cơ thể bạn có nhiều xương gấp bao nhiêu lần một bàn tay?",
+    "a": {
+      "name": "Một bàn tay",
+      "value": "27 xương"
+    },
+    "b": {
+      "name": "Toàn bộ cơ thể",
+      "value": "206 xương"
+    },
+    "how": "Bàn tay và bàn chân chiếm hơn một nửa số xương đó.",
+    "show": "khoảng 7,6"
+  },
+  "neptune": {
+    "q": "Sao Hải Vương mất bao nhiêu năm Trái Đất để đi hết một vòng quanh Mặt Trời?",
+    "a": {
+      "name": "Năm Trái Đất",
+      "value": "1 năm"
+    },
+    "b": {
+      "name": "Năm Sao Hải Vương",
+      "value": "165 năm"
+    },
+    "how": "Nó vừa hoàn thành vòng đầu tiên kể từ khi được phát hiện vào năm 2011.",
+    "show": "khoảng 165"
+  },
+  "cloud": {
+    "q": "Bao nhiêu chiếc ô tô mới nặng bằng một đám mây trắng bồng bềnh?",
+    "a": {
+      "name": "Một chiếc ô tô",
+      "value": "khoảng 1,5 tấn"
+    },
+    "b": {
+      "name": "Một đám mây tích",
+      "value": "khoảng 500 tấn"
+    },
+    "how": "Lượng nước của nó trải đều trong khoảng một kilômét khối không khí.",
+    "show": "khoảng 330"
+  },
+  "tallestdog": {
+    "q": "Chú chó cao nhất từng tồn tại cao gấp bao nhiêu lần chú chó nhỏ nhất đang sống?",
+    "a": {
+      "name": "Chó nhỏ nhất",
+      "value": "9,1 cm"
+    },
+    "b": {
+      "name": "Chó cao nhất từng tồn tại",
+      "value": "1,12 m"
+    },
+    "how": "Pearl, một chú chihuahua, và Zeus, một chú chó Đan Mạch. Đo tại vai.",
+    "show": "khoảng 12"
+  },
+  "olympus": {
+    "q": "Núi Olympus Mons trên Sao Hỏa cao gấp bao nhiêu lần đỉnh Everest?",
+    "a": {
+      "name": "Đỉnh Everest",
+      "value": "8.849 m"
+    },
+    "b": {
+      "name": "Olympus Mons",
+      "value": "khoảng 21.900 m"
+    },
+    "how": "Một ngọn núi lửa rộng bằng bang Arizona.",
+    "show": "khoảng 2,5"
+  },
+  "beaked": {
+    "q": "Cá voi mỏ khoằm Cuvier có thể lặn sâu gấp bao nhiêu lần thợ lặn bình khí sâu nhất?",
+    "a": {
+      "name": "Thợ lặn bình khí sâu nhất",
+      "value": "332 m"
+    },
+    "b": {
+      "name": "Cá voi mỏ khoằm Cuvier",
+      "value": "2.992 m"
+    },
+    "how": "Nó có thể nín thở hơn ba tiếng rưỡi.",
+    "show": "khoảng 9"
+  },
+  "walkjet": {
+    "q": "Máy bay chở khách nhanh gấp bao nhiêu lần đi bộ?",
+    "a": {
+      "name": "Đi bộ",
+      "value": "5 km/h"
+    },
+    "b": {
+      "name": "Máy bay chở khách",
+      "value": "khoảng 900 km/h"
+    },
+    "how": "Một chuyến bay 10 giờ sẽ mất khoảng 75 ngày đi bộ, không nghỉ.",
+    "show": "khoảng 180"
+  },
+  "sunmoon": {
+    "q": "Mặt Trời rộng gấp bao nhiêu lần Mặt Trăng?",
+    "a": {
+      "name": "Mặt Trăng",
+      "value": "3.475 km"
+    },
+    "b": {
+      "name": "Mặt Trời",
+      "value": "1,39 triệu km"
+    },
+    "how": "Nó cũng xa hơn khoảng 400 lần, nên khi nhật thực chúng trông có vẻ bằng nhau.",
+    "show": "khoảng 400"
+  },
+  "gold": {
+    "q": "Vàng nặng gấp bao nhiêu lần cùng một lượng nước?",
+    "a": {
+      "name": "Một lít nước",
+      "value": "1 kg"
+    },
+    "b": {
+      "name": "Một lít vàng",
+      "value": "19,3 kg"
+    },
+    "how": "Chỉ có vài kim loại đặc hơn, như bạch kim và osimi."
+  },
+  "goldengate": {
+    "q": "Dây cáp trong các sợi cáp của Cầu Cổng Vàng nối lại có thể quấn quanh Trái Đất bao nhiêu vòng?",
+    "a": {
+      "name": "Một vòng quanh Trái Đất",
+      "value": "40.075 km"
+    },
+    "b": {
+      "name": "Dây trong cáp của cầu",
+      "value": "khoảng 129.000 km"
+    },
+    "how": "Mỗi dây cáp chính trong hai dây cáp chính được tạo thành từ 27.572 sợi dây.",
+    "show": "khoảng 3,2"
+  },
+  "bullettrain": {
+    "q": "Tàu siêu tốc Nhật Bản nhanh gấp bao nhiêu lần một người đi xe đạp?",
+    "a": {
+      "name": "Người đi xe đạp",
+      "value": "khoảng 20 km/h"
+    },
+    "b": {
+      "name": "Tàu siêu tốc",
+      "value": "320 km/h"
+    },
+    "how": "Tốc độ tối đa khi vận hành, trên tuyến Shinkansen Tōhoku.",
+    "show": "khoảng 16"
+  },
+  "superbowl": {
+    "q": "Một quảng cáo Super Bowl năm 2025 có giá gấp bao nhiêu lần năm 1967?",
+    "a": {
+      "name": "Quảng cáo Super Bowl năm 1967",
+      "value": "khoảng 40.000 USD"
+    },
+    "b": {
+      "name": "Quảng cáo Super Bowl năm 2025",
+      "value": "khoảng 8 triệu USD"
+    },
+    "how": "Giá theo thời điểm đó, không điều chỉnh theo lạm phát.",
+    "show": "khoảng 200"
+  },
+  "dinoreign": {
+    "q": "Khủng long sống trên Trái Đất lâu gấp bao nhiêu lần loài người chúng ta đã tồn tại?",
+    "a": {
+      "name": "Loài người chúng ta đến nay",
+      "value": "khoảng 300.000 năm"
+    },
+    "b": {
+      "name": "Khủng long",
+      "value": "165 triệu năm"
+    },
+    "how": "Từ khoảng 233 đến 66 triệu năm trước. Chim chính là những con khủng long còn sống sót.",
+    "show": "khoảng 550"
+  },
+  "evbattery": {
+    "q": "Cần bao nhiêu viên pin điện thoại để lấp đầy viên pin của một chiếc xe điện?",
+    "a": {
+      "name": "Pin điện thoại",
+      "value": "khoảng 15 Wh"
+    },
+    "b": {
+      "name": "Pin xe điện",
+      "value": "khoảng 75 kWh"
+    },
+    "how": "Một chiếc xe điện cỡ trung. Xe nhỏ chứa khoảng một nửa lượng đó.",
+    "show": "khoảng 5.000"
+  },
+  "chickens": {
+    "q": "Trên Trái Đất có bao nhiêu con gà cho mỗi người?",
+    "a": {
+      "name": "Người",
+      "value": "8,3 tỷ"
+    },
+    "b": {
+      "name": "Gà",
+      "value": "khoảng 26,5 tỷ"
+    },
+    "how": "Loài chim phổ biến nhất thế giới, vượt xa mọi loài khác.",
+    "show": "khoảng 3,2"
+  },
+  "parker": {
+    "q": "Tàu thăm dò Mặt Trời Parker đã bay nhanh gấp bao nhiêu lần Trạm Vũ trụ?",
+    "a": {
+      "name": "Trạm Vũ trụ",
+      "value": "khoảng 28.000 km/h"
+    },
+    "b": {
+      "name": "Tàu thăm dò Mặt Trời Parker",
+      "value": "khoảng 692.000 km/h"
+    },
+    "how": "Vật thể nhanh nhất từng được chế tạo, khi nó bay sượt qua Mặt Trời năm 2024.",
+    "show": "khoảng 25"
+  },
+  "tour": {
+    "q": "Tour de France dài bằng bao nhiêu lần một cuộc marathon?",
+    "a": {
+      "name": "Một cuộc marathon",
+      "value": "42,2 km"
+    },
+    "b": {
+      "name": "Tour de France",
+      "value": "khoảng 3.300 km"
+    },
+    "how": "Đua trong 21 chặng kéo dài 23 ngày.",
+    "show": "khoảng 78"
+  },
+  "airwater": {
+    "q": "Nước nặng gấp bao nhiêu lần cùng một lượng không khí?",
+    "a": {
+      "name": "Một lít không khí",
+      "value": "khoảng 1,2 g"
+    },
+    "b": {
+      "name": "Một lít nước",
+      "value": "1 kg"
+    },
+    "how": "Ở mực nước biển và nhiệt độ phòng.",
+    "show": "khoảng 830"
+  },
+  "birds": {
+    "q": "Đà điểu cao gấp bao nhiêu lần chiều dài của loài chim nhỏ nhất?",
+    "a": {
+      "name": "Chim ruồi ong",
+      "value": "khoảng 5,5 cm"
+    },
+    "b": {
+      "name": "Đà điểu",
+      "value": "tới 2,8 m"
+    },
+    "how": "Chim ruồi ong, đến từ Cuba, nặng khoảng 2 gram.",
+    "show": "khoảng 50"
+  },
+  "tallshort": {
+    "q": "Người đàn ông cao nhất từng sống cao gấp bao nhiêu lần người thấp nhất?",
+    "a": {
+      "name": "Người thấp nhất",
+      "value": "54,6 cm"
+    },
+    "b": {
+      "name": "Người cao nhất",
+      "value": "272 cm"
+    },
+    "how": "Chandra Bahadur Dangi và Robert Wadlow, những người đàn ông thấp nhất và cao nhất trong lịch sử ghi nhận.",
+    "show": "khoảng 5"
+  },
+  "saltwater": {
+    "q": "Trên Trái Đất, nước mặn nhiều gấp bao nhiêu lần nước ngọt?",
+    "a": {
+      "name": "Nước ngọt",
+      "value": "2,5%"
+    },
+    "b": {
+      "name": "Nước mặn",
+      "value": "97,5%"
+    },
+    "how": "Và phần lớn nước ngọt bị đóng băng trong các chỏm băng và sông băng."
+  },
+  "moonvsiss": {
+    "q": "Mặt Trăng xa Trái Đất gấp bao nhiêu lần Trạm Vũ trụ?",
+    "a": {
+      "name": "Trạm Vũ trụ",
+      "value": "cao khoảng 420 km"
+    },
+    "b": {
+      "name": "Mặt Trăng",
+      "value": "384.400 km"
+    },
+    "how": "Nếu thu nhỏ Trái Đất thành quả bóng rổ: Trạm Vũ trụ chỉ cao 8 mm, còn Mặt Trăng cách 7 m.",
+    "show": "khoảng 900"
+  },
+  "wright": {
+    "q": "Chuyến bay dài nhất ngày nay kéo dài gấp bao nhiêu lần chuyến bay đầu tiên của anh em nhà Wright?",
+    "a": {
+      "name": "Chuyến bay đầu tiên, 1903",
+      "value": "12 giây"
+    },
+    "b": {
+      "name": "Chuyến bay dài nhất ngày nay",
+      "value": "khoảng 19 giờ"
+    },
+    "how": "Chuyến bay năm 1903 chỉ đi được 37 m. Ngày nay, chuyến bay dài nhất là từ New York đến Singapore.",
+    "show": "khoảng 5.700"
+  },
+  "people1800": {
+    "q": "Ngày nay có nhiều người sống gấp bao nhiêu lần năm 1800?",
+    "a": {
+      "name": "Năm 1800",
+      "value": "khoảng 1 tỷ"
+    },
+    "b": {
+      "name": "Ngày nay",
+      "value": "khoảng 8,3 tỷ"
+    },
+    "how": "Phải mất toàn bộ chiều dài lịch sử để đạt 1 tỷ người, và khoảng 220 năm để có thêm 7 tỷ người nữa.",
+    "show": "khoảng 8"
+  }
+}

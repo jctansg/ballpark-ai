@@ -1,0 +1,18 @@
+{
+  "name": "Ballpark AI",
+  "short_name": "Ballpark",
+  "description": "A daily game of sizing one thing against another, with AI-written questions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f4f3",
+  "theme_color": "#3d6df2",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

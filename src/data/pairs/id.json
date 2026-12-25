@@ -1,0 +1,1099 @@
+{
+  "coffee": {
+    "q": "Berapa kali lebih banyak kafein dalam secangkir kopi dibandingkan sekaleng Coke?",
+    "a": {
+      "name": "Kaleng Coke",
+      "value": "34 mg"
+    },
+    "b": {
+      "name": "Secangkir kopi",
+      "value": "sekitar 95 mg"
+    },
+    "how": "Secangkir kopi seduh 8 ons dibandingkan dengan kaleng 12 ons.",
+    "show": "sekitar 2,8"
+  },
+  "pyramid": {
+    "q": "Berapa kali lebih tua Piramida Besar dibandingkan Amerika Serikat?",
+    "a": {
+      "name": "Amerika Serikat",
+      "value": "250 tahun"
+    },
+    "b": {
+      "name": "Piramida Besar",
+      "value": "sekitar 4.600 tahun"
+    },
+    "how": "Dibangun sekitar tahun 2560 SM. Amerika mendeklarasikan kemerdekaannya pada tahun 1776.",
+    "show": "sekitar 18"
+  },
+  "moongap": {
+    "q": "Berapa banyak Bumi yang bisa muat di celah antara Bumi dan Bulan?",
+    "a": {
+      "name": "Bumi",
+      "value": "lebarnya 12.742 km"
+    },
+    "b": {
+      "name": "Celah ke Bulan",
+      "value": "384.400 km"
+    },
+    "how": "Secara berdampingan, sekitar 30 Bumi menjangkau jarak rata-rata.",
+    "show": "sekitar 30"
+  },
+  "venus": {
+    "q": "Berapa kali lebih lama Venus berputar sekali dibandingkan Bumi?",
+    "a": {
+      "name": "Bumi",
+      "value": "1 hari"
+    },
+    "b": {
+      "name": "Venus",
+      "value": "243 hari"
+    },
+    "how": "Ia berputar sangat lambat sehingga tahunnya lebih pendek dari satu putaran."
+  },
+  "burj": {
+    "q": "Berapa banyak orang, dari ujung kepala sampai ujung kaki, yang akan mencapai puncak Burj Khalifa?",
+    "a": {
+      "name": "Seseorang",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Burj Khalifa",
+      "value": "828 m"
+    },
+    "how": "Gedung tertinggi di dunia, di Dubai.",
+    "show": "sekitar 490"
+  },
+  "everest": {
+    "q": "Berapa kali lebih tinggi Gunung Everest dari Burj Khalifa?",
+    "a": {
+      "name": "Burj Khalifa",
+      "value": "828 m"
+    },
+    "b": {
+      "name": "Gunung Everest",
+      "value": "8.849 m"
+    },
+    "how": "Puncak Everest diukur dari permukaan laut, sedangkan Burj diukur dari pangkalannya, yang berada dekat permukaan laut."
+  },
+  "heart": {
+    "q": "Berapa kali lebih cepat detak jantung burung kolibri dibandingkan jantung Anda?",
+    "a": {
+      "name": "Jantungmu",
+      "value": "sekitar 70 per menit"
+    },
+    "b": {
+      "name": "Burung kolibri",
+      "value": "hingga 1.260 per menit"
+    },
+    "how": "Jantung orang dewasa yang sedang beristirahat dibandingkan dengan detak jantung tercepat yang diukur pada burung kolibri.",
+    "show": "sekitar 18"
+  },
+  "sun": {
+    "q": "Berapa kali lebih lebar Matahari dibandingkan Bumi?",
+    "a": {
+      "name": "Bumi",
+      "value": "12.742 km"
+    },
+    "b": {
+      "name": "Matahari",
+      "value": "1,39 juta km"
+    },
+    "how": "Sekitar 1,3 juta Bumi akan muat di dalamnya."
+  },
+  "redwood": {
+    "q": "Berapa kali lebih tinggi pohon hidup tertinggi dibandingkan manusia?",
+    "a": {
+      "name": "Seseorang",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Pohon tertinggi",
+      "value": "116 m"
+    },
+    "how": "Hyperion, pohon sequoia pantai di California.",
+    "show": "sekitar 68"
+  },
+  "iss": {
+    "q": "Berapa kali lebih cepat Stasiun Luar Angkasa terbang dibandingkan jet penumpang?",
+    "a": {
+      "name": "Jet penumpang",
+      "value": "sekitar 900 km/jam"
+    },
+    "b": {
+      "name": "Stasiun Luar Angkasa",
+      "value": "sekitar 28.000 km/jam"
+    },
+    "how": "Ia mengelilingi Bumi setiap 90 menit.",
+    "show": "sekitar 31"
+  },
+  "universe": {
+    "q": "Berapa kali lebih tua alam semesta dibandingkan Bumi?",
+    "a": {
+      "name": "Bumi",
+      "value": "4,54 miliar tahun"
+    },
+    "b": {
+      "name": "Alam semesta",
+      "value": "13,8 miliar tahun"
+    },
+    "how": "Bumi dan Matahari terbentuk sekitar 9 miliar tahun setelah Big Bang.",
+    "show": "sekitar 3"
+  },
+  "peregrine": {
+    "q": "Berapa kali lebih cepat elang peregrine menyelam daripada Usain Bolt pada kecepatan tertinggi?",
+    "a": {
+      "name": "Usain Bolt",
+      "value": "44,7 km/jam"
+    },
+    "b": {
+      "name": "Elang peregrine",
+      "value": "320 km/jam"
+    },
+    "how": "Menyelam pada mangsanya. Hewan tercepat di Bumi.",
+    "show": "sekitar 7"
+  },
+  "lastsupper": {
+    "q": "Berapa banyak Mona Lisa yang diperlukan untuk menutupi Perjamuan Terakhir karya Leonardo?",
+    "a": {
+      "name": "Mona Lisa",
+      "value": "77 × 53 cm"
+    },
+    "b": {
+      "name": "Perjamuan Terakhir",
+      "value": "4,6 × 8,8 m"
+    },
+    "how": "Keduanya karya Leonardo da Vinci. Perjamuan Terakhir dilukis di dinding di Milan.",
+    "show": "sekitar 99"
+  },
+  "cokesugar": {
+    "q": "Berapa sendok teh gula yang bisa menandingi gula dalam sekaleng Coke?",
+    "a": {
+      "name": "Satu sendok teh gula",
+      "value": "4 gram"
+    },
+    "b": {
+      "name": "Kaleng Coke",
+      "value": "39 gram"
+    },
+    "how": "Kaleng 355 ml.",
+    "show": "sekitar 10"
+  },
+  "whaleheart": {
+    "q": "Berapa kali lebih berat hati paus biru dibandingkan hati Anda?",
+    "a": {
+      "name": "Jantungmu",
+      "value": "sekitar 300 gram"
+    },
+    "b": {
+      "name": "Hati paus biru",
+      "value": "sekitar 180 kg"
+    },
+    "how": "Saat menyelam dalam, detaknya bisa melambat hingga dua detak per menit.",
+    "show": "sekitar 600"
+  },
+  "eiffel": {
+    "q": "Berapa kali lebih tinggi Menara Eiffel dari Patung Liberty?",
+    "a": {
+      "name": "Patung Liberty",
+      "value": "93 m"
+    },
+    "b": {
+      "name": "Menara Eiffel",
+      "value": "330 m"
+    },
+    "how": "Dari tanah sampai ke obor, termasuk alas. Perusahaan Eiffel juga membuat rangka besi patung itu.",
+    "show": "sekitar 3,5"
+  },
+  "islands": {
+    "q": "Berapa kali lebih banyak pulau yang dimiliki Swedia dibandingkan Indonesia?",
+    "a": {
+      "name": "Indonesia",
+      "value": "17.380"
+    },
+    "b": {
+      "name": "Swedia",
+      "value": "267.570"
+    },
+    "how": "Swedia menghitung setiap pulau kecil, bahkan di danau: sekitar 6 dari 10 pulaunya berada di danau dan sungai.",
+    "show": "sekitar 15"
+  },
+  "dognose": {
+    "q": "Berapa kali lebih banyak reseptor aroma yang dimiliki hidung anjing dibandingkan hidung Anda?",
+    "a": {
+      "name": "Hidungmu",
+      "value": "sekitar 6 juta"
+    },
+    "b": {
+      "name": "Hidung seekor anjing",
+      "value": "hingga 300 juta"
+    },
+    "how": "Dan bagian otaknya yang membaca bau juga jauh lebih besar.",
+    "show": "sekitar 50"
+  },
+  "ostrich": {
+    "q": "Berapa banyak telur ayam yang beratnya setara dengan satu butir telur burung unta?",
+    "a": {
+      "name": "Telur ayam",
+      "value": "sekitar 58 gram"
+    },
+    "b": {
+      "name": "Telur burung unta",
+      "value": "sekitar 1,4 kg"
+    },
+    "how": "Telur terbesar dari semua burung yang hidup.",
+    "show": "sekitar 24"
+  },
+  "sunlight": {
+    "q": "Berapa kali lebih lama sinar matahari mencapai kita dibandingkan cahaya bulan?",
+    "a": {
+      "name": "Cahaya bulan",
+      "value": "1,3 detik"
+    },
+    "b": {
+      "name": "Sinar matahari",
+      "value": "8 menit 19 detik"
+    },
+    "how": "Cahaya menempuh hampir 300.000 km setiap detik.",
+    "show": "sekitar 390"
+  },
+  "nails": {
+    "q": "Berapa kali lebih cepat kuku jari tangan Anda tumbuh dibandingkan kuku kaki Anda?",
+    "a": {
+      "name": "Kuku kaki",
+      "value": "1,6 mm sebulan"
+    },
+    "b": {
+      "name": "Kuku jari tangan",
+      "value": "3,5 mm sebulan"
+    },
+    "how": "Kuku jari tangan yang hilang akan tumbuh kembali dalam waktu sekitar 6 bulan. Kuku kaki membutuhkan waktu lebih dari satu tahun.",
+    "show": "sekitar 2"
+  },
+  "trench": {
+    "q": "Berapa banyak Burj Khalifa yang ditumpuk bisa mencapai titik terdalam lautan?",
+    "a": {
+      "name": "Burj Khalifa",
+      "value": "828 m"
+    },
+    "b": {
+      "name": "Lautan terdalam",
+      "value": "10.935 m"
+    },
+    "how": "Challenger Deep, di Palung Mariana.",
+    "show": "sekitar 13"
+  },
+  "methuselah": {
+    "q": "Berapa kali lebih tua pohon tertua yang diketahui dibandingkan manusia tertua yang pernah ada?",
+    "a": {
+      "name": "Orang tertua",
+      "value": "122 tahun"
+    },
+    "b": {
+      "name": "Pohon tertua yang diketahui",
+      "value": "sekitar 4.850 tahun"
+    },
+    "how": "Methuselah, pohon pinus bristlecone di California. Dinas Kehutanan masih belum mau mengatakan secara pasti di mana pohon itu berada.",
+    "show": "sekitar 40"
+  },
+  "floppy": {
+    "q": "Berapa banyak floppy disk yang diperlukan untuk menampung satu CD?",
+    "a": {
+      "name": "Floppy disk",
+      "value": "1,44 MB"
+    },
+    "b": {
+      "name": "CD",
+      "value": "700 MB"
+    },
+    "how": "Floppy tetap hidup sebagai ikon Simpan."
+  },
+  "eel": {
+    "q": "Berapa kali lebih besar tegangan sengatan belut listrik dibandingkan stopkontak dinding AS?",
+    "a": {
+      "name": "Stopkontak dinding AS",
+      "value": "120 V"
+    },
+    "b": {
+      "name": "Belut listrik",
+      "value": "860 V"
+    },
+    "how": "Rekor dari spesies yang dideskripsikan pada tahun 2019.",
+    "show": "sekitar 7"
+  },
+  "lightning": {
+    "q": "Berapa kali sambaran petir lebih panas dibandingkan permukaan Matahari?",
+    "a": {
+      "name": "Permukaan Matahari",
+      "value": "sekitar 5.500 °C"
+    },
+    "b": {
+      "name": "Petir",
+      "value": "hingga 28.000 °C"
+    },
+    "how": "Ia memanaskan udara dengan sangat cepat sehingga udaranya meledak keluar: itulah guntur.",
+    "show": "sekitar 5"
+  },
+  "jupiter": {
+    "q": "Berapa banyak Bumi yang berdampingan yang dapat menjangkau Jupiter?",
+    "a": {
+      "name": "Bumi",
+      "value": "12.742 km"
+    },
+    "b": {
+      "name": "Jupiter",
+      "value": "139.820 km"
+    },
+    "how": "Sekitar 1.300 Bumi akan muat di dalamnya.",
+    "show": "sekitar 11"
+  },
+  "beetles": {
+    "q": "Berapa banyak spesies kumbang yang diberi nama untuk setiap spesies mamalia?",
+    "a": {
+      "name": "Spesies mamalia",
+      "value": "sekitar 6.500"
+    },
+    "b": {
+      "name": "Spesies kumbang",
+      "value": "sekitar 400.000"
+    },
+    "how": "Sekitar seperempat dari seluruh spesies hewan yang telah diberi nama sejauh ini.",
+    "show": "sekitar 60"
+  },
+  "calf": {
+    "q": "Berapa kali lebih cepat kenaikan berat badan bayi paus biru dibandingkan bayi manusia?",
+    "a": {
+      "name": "Bayi manusia",
+      "value": "sekitar 30 gram sehari"
+    },
+    "b": {
+      "name": "Anak paus biru",
+      "value": "sekitar 90 kg sehari"
+    },
+    "how": "Induknya menghasilkan sekitar 200 kg susu sehari.",
+    "show": "sekitar 3.000"
+  },
+  "vatican": {
+    "q": "Berapa banyak Kota Vatikan yang bisa ditampung di Central Park New York?",
+    "a": {
+      "name": "Kota Vatikan",
+      "value": "0,49 km²"
+    },
+    "b": {
+      "name": "Central Park",
+      "value": "3,41 km²"
+    },
+    "how": "Negara terkecil di dunia.",
+    "show": "sekitar 7"
+  },
+  "trex": {
+    "q": "Berapa kali lebih jauh ke masa lalu Stegosaurus hidup dibandingkan T. rex?",
+    "a": {
+      "name": "T. rex",
+      "value": "67 juta tahun yang lalu"
+    },
+    "b": {
+      "name": "Stegosaurus",
+      "value": "150 juta tahun yang lalu"
+    },
+    "how": "T. rex hidup lebih dekat dengan kita dibandingkan dengan Stegosaurus.",
+    "show": "sekitar 2,2"
+  },
+  "angel": {
+    "q": "Berapa kali lebih tinggi air terjun tertinggi di dunia dibandingkan Air Terjun Niagara?",
+    "a": {
+      "name": "Air Terjun Niagara",
+      "value": "57 m"
+    },
+    "b": {
+      "name": "Air Terjun Angel",
+      "value": "979 m"
+    },
+    "how": "Angel Falls, di Venezuela. Sebagian besar air berubah menjadi kabut sebelum mendarat.",
+    "show": "sekitar 17"
+  },
+  "potter": {
+    "q": "Berapa hari Anda perlu berbicara untuk mengucapkan setiap kata dalam buku-buku Harry Potter?",
+    "a": {
+      "name": "Kata-kata yang Anda ucapkan dalam sehari",
+      "value": "sekitar 16.000"
+    },
+    "b": {
+      "name": "Ketujuh buku tersebut",
+      "value": "1,08 juta kata"
+    },
+    "how": "Dari sebuah penelitian yang merekam orang-orang sepanjang hari.",
+    "show": "sekitar 68"
+  },
+  "voyager": {
+    "q": "Berapa kali lebih cepat Voyager 1 terbang dibandingkan mobil di jalan raya?",
+    "a": {
+      "name": "Mobil di jalan raya",
+      "value": "100 km/jam"
+    },
+    "b": {
+      "name": "Voyager 1",
+      "value": "sekitar 61.000 km/jam"
+    },
+    "how": "Diluncurkan pada tahun 1977, ini adalah benda terjauh yang pernah dibuat manusia.",
+    "show": "sekitar 610"
+  },
+  "chaser": {
+    "q": "Berapa kali lebih banyak kata yang diketahui Chaser si border collie dibandingkan anjing pada umumnya?",
+    "a": {
+      "name": "Anjing pada umumnya",
+      "value": "sekitar 89 kata"
+    },
+    "b": {
+      "name": "Chaser",
+      "value": "1.022 kata"
+    },
+    "how": "Dia dapat mengambil 1.022 mainan mana pun berdasarkan namanya. Anjing pada umumnya mengetahui 15 hingga 215 kata.",
+    "show": "sekitar 11"
+  },
+  "earthspeed": {
+    "q": "Berapa kali lebih cepat Bumi mengorbit Matahari dibandingkan Stasiun Luar Angkasa mengorbit Bumi?",
+    "a": {
+      "name": "Stasiun Luar Angkasa",
+      "value": "sekitar 28.000 km/jam"
+    },
+    "b": {
+      "name": "Bumi",
+      "value": "sekitar 107.000 km/jam"
+    },
+    "how": "Sekitar 30 km setiap detik, dan Anda tidak merasakan apa pun.",
+    "show": "sekitar 3,9"
+  },
+  "hundredyears": {
+    "q": "Berapa kali lebih lama Perang Seratus Tahun berlangsung dibandingkan Perang Dunia II?",
+    "a": {
+      "name": "Perang Dunia II",
+      "value": "6 tahun"
+    },
+    "b": {
+      "name": "Perang Seratus Tahun",
+      "value": "116 tahun"
+    },
+    "how": "Inggris melawan Prancis, dari tahun 1337 hingga 1453.",
+    "show": "sekitar 19"
+  },
+  "scallop": {
+    "q": "Berapa kali lebih banyak mata yang dimiliki kerang dibandingkan mata Anda?",
+    "a": {
+      "name": "Anda",
+      "value": "2 mata"
+    },
+    "b": {
+      "name": "Kerang",
+      "value": "hingga 200 mata"
+    },
+    "how": "Mata kecil melapisi tepi cangkangnya, masing-masing dengan cermin di dalamnya.",
+    "show": "hingga 100"
+  },
+  "trees": {
+    "q": "Berapa banyak pohon yang ada untuk setiap orang di bumi?",
+    "a": {
+      "name": "Orang-orang",
+      "value": "8,3 miliar"
+    },
+    "b": {
+      "name": "Pohon",
+      "value": "sekitar 3 triliun"
+    },
+    "how": "Dihitung dari gambar satelit dan survei lapangan pada tahun 2015.",
+    "show": "sekitar 370"
+  },
+  "bigmac": {
+    "q": "Berapa banyak apel yang memiliki kalori sebanyak Big Mac?",
+    "a": {
+      "name": "Sebuah apel",
+      "value": "95 kkal"
+    },
+    "b": {
+      "name": "Big Mac",
+      "value": "580 kkal"
+    },
+    "how": "Sebuah apel berukuran sedang.",
+    "show": "sekitar 6"
+  },
+  "penny": {
+    "q": "Berapa kali lipat biaya yang dikeluarkan untuk menghasilkan satu sen AS dibandingkan nilainya?",
+    "a": {
+      "name": "Satu sen",
+      "value": "1 sen"
+    },
+    "b": {
+      "name": "Membuat satu",
+      "value": "3,7 sen"
+    },
+    "how": "Pada tahun 2024. AS berhenti mencetak koin sen pada tahun 2025.",
+    "show": "sekitar 3,7"
+  },
+  "moonjump": {
+    "q": "Berapa kali lebih tinggi Anda bisa melompat di Bulan daripada di Bumi?",
+    "a": {
+      "name": "Lompatan di Bumi",
+      "value": "50 cm"
+    },
+    "b": {
+      "name": "Lompatan yang sama di Bulan",
+      "value": "sekitar 3 m"
+    },
+    "how": "Bulan menarik dengan gaya sekitar seperenamnya. Pakaian antariksa tidak termasuk.",
+    "show": "sekitar 6"
+  },
+  "russia": {
+    "q": "Berapa banyak Inggris Raya yang bisa muat di dalam Rusia?",
+    "a": {
+      "name": "Inggris Raya",
+      "value": "243.610 km²"
+    },
+    "b": {
+      "name": "Rusia",
+      "value": "17,1 juta km²"
+    },
+    "how": "Rusia mencakup 11 zona waktu.",
+    "show": "sekitar 70"
+  },
+  "bamboo": {
+    "q": "Berapa kali bambu bisa tumbuh lebih cepat dibandingkan rambut Anda?",
+    "a": {
+      "name": "Rambutmu",
+      "value": "sekitar 0,4 mm sehari"
+    },
+    "b": {
+      "name": "Bambu",
+      "value": "hingga 91 cm sehari"
+    },
+    "how": "Beberapa spesies. Anda hampir bisa menontonnya.",
+    "show": "sekitar 2.300"
+  },
+  "nazare": {
+    "q": "Berapa banyak orang yang ditumpuk bisa menyamai ombak terbesar yang pernah ditunggangi peselancar?",
+    "a": {
+      "name": "Seseorang",
+      "value": "1,7 m"
+    },
+    "b": {
+      "name": "Ombak terbesar yang ditunggangi",
+      "value": "26,2 m"
+    },
+    "how": "Sebastian Steudtner, di Nazaré di Portugal, pada tahun 2020.",
+    "show": "sekitar 15"
+  },
+  "bees": {
+    "q": "Berapa kali lebih cepat lebah madu mengepakkan sayapnya dibandingkan burung kolibri?",
+    "a": {
+      "name": "Burung kolibri",
+      "value": "sekitar 53 kepakan per detik"
+    },
+    "b": {
+      "name": "Lebah madu",
+      "value": "sekitar 230 kepakan per detik"
+    },
+    "how": "Dibandingkan dengan burung kolibri tenggorokan rubi. Kepakan cepatnya itulah yang menimbulkan dengung.",
+    "show": "sekitar 4,3"
+  },
+  "everlived": {
+    "q": "Berapa banyak orang yang pernah hidup untuk setiap orang yang hidup saat ini?",
+    "a": {
+      "name": "Hidup hari ini",
+      "value": "8,3 miliar"
+    },
+    "b": {
+      "name": "Pernah hidup",
+      "value": "sekitar 117 miliar"
+    },
+    "how": "Perkiraan oleh Population Reference Bureau.",
+    "show": "sekitar 14"
+  },
+  "writing": {
+    "q": "Berapa kali lebih lama manusia ada dibandingkan tulisan?",
+    "a": {
+      "name": "Tulisan",
+      "value": "sekitar 5.200 tahun"
+    },
+    "b": {
+      "name": "Manusia",
+      "value": "sekitar 300.000 tahun"
+    },
+    "how": "Tulisan tertua berasal dari Mesopotamia, sekitar tahun 3200 SM.",
+    "show": "sekitar 58"
+  },
+  "kola": {
+    "q": "Berapa kali lebih dalam pusat bumi dibandingkan lubang terdalam yang pernah dibor?",
+    "a": {
+      "name": "Lubang terdalam",
+      "value": "12,3 km"
+    },
+    "b": {
+      "name": "Pusat Bumi",
+      "value": "6.371 km"
+    },
+    "how": "Lubang Bor Super Dalam Kola, di Rusia. Lebarnya hanya 23 cm.",
+    "show": "sekitar 520"
+  },
+  "led": {
+    "q": "Berapa kali lebih lama bohlam LED bertahan dibandingkan bohlam pijar lama?",
+    "a": {
+      "name": "Bola lampu pijar",
+      "value": "1.000 jam"
+    },
+    "b": {
+      "name": "Bohlam LED",
+      "value": "hingga 25.000 jam"
+    },
+    "how": "Dan menggunakan energi 75 hingga 90% lebih sedikit.",
+    "show": "hingga 25"
+  },
+  "concorde": {
+    "q": "Berapa kali lebih cepat Concorde terbang dibandingkan jet penumpang biasa?",
+    "a": {
+      "name": "Jet penumpang",
+      "value": "sekitar 900 km/jam"
+    },
+    "b": {
+      "name": "Concorde",
+      "value": "sekitar 2.180 km/jam"
+    },
+    "how": "London ke New York dalam waktu sekitar 3,5 jam. Concorde pensiun pada tahun 2003.",
+    "show": "sekitar 2,4"
+  },
+  "africa": {
+    "q": "Berapa banyak Greenland yang bisa ditampung di Afrika?",
+    "a": {
+      "name": "Greenland",
+      "value": "2,17 juta km²"
+    },
+    "b": {
+      "name": "Afrika",
+      "value": "30,4 juta km²"
+    },
+    "how": "Sebagian besar peta dunia membentang jauh ke utara, sehingga ukurannya terlihat hampir sama.",
+    "show": "sekitar 14"
+  },
+  "medal": {
+    "q": "Berapa kali lebih berat medali emas Olimpiade dibandingkan emas di dalamnya?",
+    "a": {
+      "name": "Emas di dalamnya",
+      "value": "6 gram"
+    },
+    "b": {
+      "name": "Medali emas",
+      "value": "529 gram"
+    },
+    "how": "Sebagian besar terbuat dari perak, dengan setidaknya 6 gram emas di atasnya. Paris 2024.",
+    "show": "sekitar 88"
+  },
+  "millipede": {
+    "q": "Berapa kali lebih banyak kaki yang dimiliki kaki seribu dengan kaki terbanyak dibandingkan Anda?",
+    "a": {
+      "name": "Anda",
+      "value": "2 kaki"
+    },
+    "b": {
+      "name": "Kaki seribu dengan kaki terbanyak",
+      "value": "1.306 kaki"
+    },
+    "how": "Ditemukan 60 m di bawah tanah di Australia Barat, dan dijelaskan pada tahun 2021."
+  },
+  "hairblood": {
+    "q": "Berapa banyak sel darah merah yang disusun berdampingan dapat menjangkau selebar sehelai rambut?",
+    "a": {
+      "name": "Sel darah merah",
+      "value": "sekitar 7,5 mikron"
+    },
+    "b": {
+      "name": "Sebuah rambut",
+      "value": "sekitar 75 mikron"
+    },
+    "how": "Rambut sangat bervariasi, dari sekitar 20 hingga 180 µm.",
+    "show": "sekitar 10"
+  },
+  "greenland": {
+    "q": "Berapa kali hiu Greenland bisa hidup lebih lama dibandingkan manusia tertua yang pernah ada?",
+    "a": {
+      "name": "Orang tertua",
+      "value": "122 tahun"
+    },
+    "b": {
+      "name": "Hiu Greenland",
+      "value": "sekitar 400 tahun"
+    },
+    "how": "Diperkirakan dari lensa mata: yang tertua berusia 272 hingga 512 tahun.",
+    "show": "sekitar 3,3"
+  },
+  "rain": {
+    "q": "Berapa kali lebih banyak hujan yang turun setiap tahun di kota terbasah di dunia dibandingkan di London?",
+    "a": {
+      "name": "London",
+      "value": "sekitar 600 mm"
+    },
+    "b": {
+      "name": "Mawsynram",
+      "value": "sekitar 11.900 mm"
+    },
+    "how": "Di India. Sebagian besar jatuh pada musim hujan.",
+    "show": "sekitar 20"
+  },
+  "languages": {
+    "q": "Berapa banyak bahasa yang digunakan di setiap negara di dunia?",
+    "a": {
+      "name": "Negara",
+      "value": "195"
+    },
+    "b": {
+      "name": "Bahasa",
+      "value": "sekitar 7.170"
+    },
+    "how": "Papua Nugini sendiri memiliki lebih dari 800 bahasa.",
+    "show": "sekitar 37"
+  },
+  "cullinan": {
+    "q": "Berapa kali lebih berat berlian permata terbesar yang pernah ditemukan dibandingkan berlian satu karat?",
+    "a": {
+      "name": "Berlian satu karat",
+      "value": "1 karat"
+    },
+    "b": {
+      "name": "Cullinan",
+      "value": "3.106 karat"
+    },
+    "how": "Ditemukan di Afrika Selatan pada tahun 1905. Dua potongan batu terbesarnya ada di Permata Mahkota Inggris."
+  },
+  "karman": {
+    "q": "Berapa banyak Gunung Everest yang ditumpuk bisa mencapai tepi angkasa?",
+    "a": {
+      "name": "Gunung Everest",
+      "value": "8.849 m"
+    },
+    "b": {
+      "name": "Tepi angkasa",
+      "value": "100 km"
+    },
+    "how": "Garis Kármán, tempat konon bermulanya ruang angkasa.",
+    "show": "sekitar 11"
+  },
+  "sound": {
+    "q": "Berapa kali lebih cepat bunyi merambat melalui air dibandingkan melalui udara?",
+    "a": {
+      "name": "Melalui udara",
+      "value": "343 m/s"
+    },
+    "b": {
+      "name": "Melalui air",
+      "value": "sekitar 1.480 m/s"
+    },
+    "how": "Melalui baja, kecepatannya masih lebih cepat, sekitar 5.900 m/s.",
+    "show": "sekitar 4,3"
+  },
+  "bones": {
+    "q": "Berapa kali lebih banyak tulang di seluruh tubuh Anda dibandingkan di satu tangan?",
+    "a": {
+      "name": "Satu tangan",
+      "value": "27 tulang"
+    },
+    "b": {
+      "name": "Seluruh tubuh",
+      "value": "206 tulang"
+    },
+    "how": "Tangan dan kaki Anda memegang lebih dari setengahnya.",
+    "show": "sekitar 7,6"
+  },
+  "neptune": {
+    "q": "Berapa tahun Bumi yang dibutuhkan Neptunus untuk mengelilingi Matahari satu kali?",
+    "a": {
+      "name": "Tahun Bumi",
+      "value": "1 tahun"
+    },
+    "b": {
+      "name": "Tahun Neptunus",
+      "value": "165 tahun"
+    },
+    "how": "Ia menyelesaikan putaran pertamanya sejak ditemukan pada tahun 2011.",
+    "show": "sekitar 165"
+  },
+  "cloud": {
+    "q": "Berapa banyak mobil yang beratnya setara dengan satu awan putih halus?",
+    "a": {
+      "name": "Sebuah mobil",
+      "value": "sekitar 1,5 ton"
+    },
+    "b": {
+      "name": "Awan kumulus",
+      "value": "sekitar 500 ton"
+    },
+    "how": "Airnya tersebar melalui sekitar satu kilometer kubik udara.",
+    "show": "sekitar 330"
+  },
+  "tallestdog": {
+    "q": "Berapa kali lebih tinggi anjing tertinggi dibandingkan anjing terkecil yang masih hidup?",
+    "a": {
+      "name": "Anjing terkecil",
+      "value": "9,1 cm"
+    },
+    "b": {
+      "name": "Anjing tertinggi yang pernah ada",
+      "value": "1,12 m"
+    },
+    "how": "Pearl, seekor chihuahua, dan Zeus, seekor Great Dane. Diukur di bahu.",
+    "show": "sekitar 12"
+  },
+  "olympus": {
+    "q": "Berapa kali lebih tinggi Olympus Mons di Mars dibandingkan Gunung Everest?",
+    "a": {
+      "name": "Gunung Everest",
+      "value": "8.849 m"
+    },
+    "b": {
+      "name": "Olympus Mons",
+      "value": "sekitar 21.900 m"
+    },
+    "how": "Sebuah gunung berapi selebar Arizona.",
+    "show": "sekitar 2,5"
+  },
+  "beaked": {
+    "q": "Berapa kali paus paruh Cuvier bisa menyelam lebih dalam dibandingkan penyelam terdalam?",
+    "a": {
+      "name": "Menyelam scuba terdalam",
+      "value": "332 m"
+    },
+    "b": {
+      "name": "Paus berparuh Cuvier",
+      "value": "2.992 m"
+    },
+    "how": "Ia dapat menahan napas selama lebih dari tiga setengah jam.",
+    "show": "sekitar 9"
+  },
+  "walkjet": {
+    "q": "Berapa kali lebih cepat jet penumpang daripada berjalan kaki?",
+    "a": {
+      "name": "Berjalan",
+      "value": "5 km/jam"
+    },
+    "b": {
+      "name": "Jet penumpang",
+      "value": "sekitar 900 km/jam"
+    },
+    "how": "Penerbangan 10 jam akan memakan waktu sekitar 75 hari berjalan kaki, tanpa henti.",
+    "show": "sekitar 180"
+  },
+  "sunmoon": {
+    "q": "Berapa kali lebih lebar Matahari dibandingkan Bulan?",
+    "a": {
+      "name": "Bulan",
+      "value": "3.475 km"
+    },
+    "b": {
+      "name": "Matahari",
+      "value": "1,39 juta km"
+    },
+    "how": "Jaraknya juga sekitar 400 kali lebih jauh, jadi saat gerhana, ukurannya terlihat sama.",
+    "show": "sekitar 400"
+  },
+  "gold": {
+    "q": "Berapa kali lebih berat emas dibandingkan air dengan jumlah yang sama?",
+    "a": {
+      "name": "Satu liter air",
+      "value": "1 kg"
+    },
+    "b": {
+      "name": "Satu liter emas",
+      "value": "19,3 kg"
+    },
+    "how": "Hanya beberapa logam yang lebih padat, seperti platina dan osmium."
+  },
+  "goldengate": {
+    "q": "Berapa kali panjang kawat di kabel Jembatan Golden Gate bisa mengelilingi Bumi?",
+    "a": {
+      "name": "Sekali mengelilingi Bumi",
+      "value": "40.075 km"
+    },
+    "b": {
+      "name": "Kawat di kabelnya",
+      "value": "sekitar 129.000 km"
+    },
+    "how": "Masing-masing dari dua kabel utamanya terbuat dari 27.572 kawat.",
+    "show": "sekitar 3,2"
+  },
+  "bullettrain": {
+    "q": "Berapa kali lebih cepat kereta peluru Jepang dibandingkan pengendara sepeda?",
+    "a": {
+      "name": "Pengendara sepeda",
+      "value": "sekitar 20 km/jam"
+    },
+    "b": {
+      "name": "Kereta peluru",
+      "value": "320 km/jam"
+    },
+    "how": "Kecepatan tertingginya saat beroperasi, di Tōhoku Shinkansen.",
+    "show": "sekitar 16"
+  },
+  "superbowl": {
+    "q": "Berapa kali lebih mahal biaya iklan Super Bowl pada tahun 2025 dibandingkan pada tahun 1967?",
+    "a": {
+      "name": "Iklan Super Bowl, 1967",
+      "value": "sekitar $40.000"
+    },
+    "b": {
+      "name": "Iklan Super Bowl, 2025",
+      "value": "sekitar $8 juta"
+    },
+    "how": "Harga pada saat itu, tidak disesuaikan dengan inflasi.",
+    "show": "sekitar 200"
+  },
+  "dinoreign": {
+    "q": "Berapa kali lebih lama dinosaurus berkeliaran di Bumi dibandingkan keberadaan spesies kita?",
+    "a": {
+      "name": "Spesies kita sejauh ini",
+      "value": "sekitar 300.000 tahun"
+    },
+    "b": {
+      "name": "Dinosaurus",
+      "value": "165 juta tahun"
+    },
+    "how": "Dari sekitar 233 hingga 66 juta tahun yang lalu. Burung adalah dinosaurus yang bertahan hidup.",
+    "show": "sekitar 550"
+  },
+  "evbattery": {
+    "q": "Berapa banyak baterai telepon yang diperlukan untuk mengisi baterai mobil listrik?",
+    "a": {
+      "name": "Baterai telepon",
+      "value": "sekitar 15 Wh"
+    },
+    "b": {
+      "name": "Baterai mobil listrik",
+      "value": "sekitar 75 kWh"
+    },
+    "how": "Mobil listrik ukuran sedang. Yang kecil menampung sekitar setengahnya.",
+    "show": "sekitar 5.000"
+  },
+  "chickens": {
+    "q": "Berapa banyak ayam yang hidup untuk setiap orang di bumi?",
+    "a": {
+      "name": "Orang-orang",
+      "value": "8,3 miliar"
+    },
+    "b": {
+      "name": "Ayam",
+      "value": "sekitar 26,5 miliar"
+    },
+    "how": "Sejauh ini merupakan burung yang paling banyak jumlahnya di dunia.",
+    "show": "sekitar 3,2"
+  },
+  "parker": {
+    "q": "Berapa kali lebih cepat Parker Solar Probe terbang dibandingkan Stasiun Luar Angkasa?",
+    "a": {
+      "name": "Stasiun Luar Angkasa",
+      "value": "sekitar 28.000 km/jam"
+    },
+    "b": {
+      "name": "Parker Solar Probe",
+      "value": "sekitar 692.000 km/jam"
+    },
+    "how": "Benda tercepat yang pernah dibuat, saat ia melewati Matahari pada tahun 2024.",
+    "show": "sekitar 25"
+  },
+  "tour": {
+    "q": "Berapa kali lebih panjang Tour de France dibandingkan sebuah maraton?",
+    "a": {
+      "name": "Sebuah maraton",
+      "value": "42,2 km"
+    },
+    "b": {
+      "name": "Tour de France",
+      "value": "sekitar 3.300 km"
+    },
+    "how": "Dikendarai dalam 21 tahap selama 23 hari.",
+    "show": "sekitar 78"
+  },
+  "airwater": {
+    "q": "Berapa kali lebih berat air dibandingkan udara dengan jumlah yang sama?",
+    "a": {
+      "name": "Satu liter udara",
+      "value": "sekitar 1,2 gram"
+    },
+    "b": {
+      "name": "Satu liter air",
+      "value": "1 kg"
+    },
+    "how": "Di permukaan laut dan suhu kamar.",
+    "show": "sekitar 830"
+  },
+  "birds": {
+    "q": "Berapa kali lebih tinggi seekor burung unta dibandingkan dengan panjang burung terkecil?",
+    "a": {
+      "name": "Burung kolibri lebah",
+      "value": "sekitar 5,5 cm"
+    },
+    "b": {
+      "name": "Burung unta",
+      "value": "hingga 2,8 m"
+    },
+    "how": "Burung kolibri lebah, dari Kuba, memiliki berat sekitar 2 gram.",
+    "show": "sekitar 50"
+  },
+  "tallshort": {
+    "q": "Berapa kali lebih tinggi pria tertinggi dibandingkan pria terpendek?",
+    "a": {
+      "name": "Pria terpendek",
+      "value": "54,6 cm"
+    },
+    "b": {
+      "name": "Pria tertinggi",
+      "value": "272 cm"
+    },
+    "how": "Chandra Bahadur Dangi dan Robert Wadlow, pria terpendek dan tertinggi yang pernah tercatat.",
+    "show": "sekitar 5"
+  },
+  "saltwater": {
+    "q": "Berapa kali lebih banyak air asin di bumi dibandingkan air tawar?",
+    "a": {
+      "name": "Air tawar",
+      "value": "2,5%"
+    },
+    "b": {
+      "name": "Air asin",
+      "value": "97,5%"
+    },
+    "how": "Dan sebagian besar air tawar membeku di lapisan es dan gletser."
+  },
+  "moonvsiss": {
+    "q": "Berapa kali jarak Bulan lebih jauh dari Stasiun Luar Angkasa?",
+    "a": {
+      "name": "Stasiun Luar Angkasa",
+      "value": "sekitar 420 km ke atas"
+    },
+    "b": {
+      "name": "Bulan",
+      "value": "384.400 km"
+    },
+    "how": "Kecilkan Bumi menjadi bola basket: Stasiun berjarak 8 mm dan Bulan berjarak 7 m.",
+    "show": "sekitar 900"
+  },
+  "wright": {
+    "q": "Berapa kali penerbangan terpanjang hari ini dibandingkan penerbangan pertama Wright bersaudara?",
+    "a": {
+      "name": "Penerbangan pertama, 1903",
+      "value": "12 detik"
+    },
+    "b": {
+      "name": "Penerbangan terpanjang hari ini",
+      "value": "sekitar 19 jam"
+    },
+    "how": "Penerbangan tahun 1903 menempuh jarak 37 m. Hari ini berangkat dari New York ke Singapura.",
+    "show": "sekitar 5.700"
+  },
+  "people1800": {
+    "q": "Berapa kali lebih banyak orang yang hidup sekarang dibandingkan pada tahun 1800?",
+    "a": {
+      "name": "Pada tahun 1800",
+      "value": "sekitar 1 miliar"
+    },
+    "b": {
+      "name": "Hari ini",
+      "value": "sekitar 8,3 miliar"
+    },
+    "how": "Butuh seluruh sejarah untuk mencapai 1 miliar, dan sekitar 220 tahun untuk menambah 7 miliar lagi.",
+    "show": "sekitar 8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  // Freebuff Sites runs deploy.json; it reads the storage bindings declared
+  // here and creates them on deploy. Also enough for `wrangler dev` after a
+  // build. Astro builds the site into ./dist; the Worker serves it through
+  // the ASSETS binding and answers /api/guess for everyone's guesses.
+  "name": "ballpark-ai",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-11",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": true },
+  "d1_databases": [{ "binding": "DB", "database_name": "ballpark-ai", "database_id": "00000000-0000-0000-0000-000000000000" }]
+}
