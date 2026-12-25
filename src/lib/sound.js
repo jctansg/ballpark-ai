@@ -27,7 +27,18 @@ export function unlock() {
   }
 }
 
+/**
+ * Whether the player has muted sound effects (persisted in localStorage).
+ * @returns {boolean}
+ */
 export const isMuted = () => muted
+
+/**
+ * Mute or unmute sound effects and remember the choice for future visits.
+ * Storage errors (private mode, disabled storage) are ignored so muting still
+ * works for the current page.
+ * @param {boolean} value
+ */
 export function setMuted(value) {
   muted = value
   try {
@@ -56,6 +67,11 @@ function tone(freq, { at = 0, dur = 0.12, type = 'sine', gain = 0.12, to = null 
   osc.stop(t + dur + 0.02)
 }
 
+/**
+ * Convert a MIDI note number to its frequency in Hz (A4 = note 69 = 440 Hz).
+ * @param {number} n
+ * @returns {number}
+ */
 const NOTE = (n) => 440 * 2 ** ((n - 69) / 12)
 
 export const sfx = {

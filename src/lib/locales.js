@@ -5,7 +5,8 @@
   indexable URLs (`/zh/`, `/vi/`, ...). `vn` is the internal code; it maps to
   the ISO `vi` prefix / hreflang.
 */
-export const BASE = import.meta.env.BASE_URL.replace(/\/+$/, '');
+/* Astro exposes the deploy base as import.meta.env.BASE_URL; plain Node tests fall back to /ballpark-ai. */
+export const BASE = (((import.meta.env && import.meta.env.BASE_URL) || '/ballpark-ai/')).replace(/\/+$/, '');
 
 export const LANGS = [
   { code: 'en', label: 'English', short: 'EN', htmlLang: 'en', dir: 'ltr', prefix: '', hreflang: 'en', ogLocale: 'en_US' },

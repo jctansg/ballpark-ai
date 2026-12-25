@@ -53,7 +53,7 @@ export function buildSitemap() {
   const entries = LANGS.map((locale) => ({
     loc: localizedUrl(locale.code),
     lastmod: today,
-    changefreq: 'monthly',
+    changefreq: 'daily',
     priority: locale.code === 'en' ? '1.0' : '0.8',
     alternates,
   }));

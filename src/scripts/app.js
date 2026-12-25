@@ -207,6 +207,11 @@ let setBusy = false; // true while the AI is writing a new set
 
 /** The comparison shown on the current round (built-in record or AI question). */
 const cur = () => (st.mode === 'daily' ? byId.get(st.deck[st.i]) : localQuestion(st.custom[st.i]));
+/**
+ * Sum of the points scored so far in today's set (each round is out of 100,
+ * so a full five-round set is out of 500).
+ * @returns {number}
+ */
 const total = () => st.res.reduce((s, r) => s + r.p, 0);
 
 $('#day').textContent = `#${day}`;
@@ -222,6 +227,11 @@ const PX_PER_TENFOLD = 110; // how far to drag for ten times bigger
 
 let size = Math.log10(2); // the guess being sized, as a power of ten
 let touched = false;
+/**
+ * The guess as the player sees it: 10^size rounded to two significant
+ * figures, so the readout stays tidy ("7", "120") while dragging.
+ * @returns {number}
+ */
 const value = () => sig(10 ** size, 2);
 
 /**

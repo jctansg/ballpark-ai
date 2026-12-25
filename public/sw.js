@@ -1,34 +1,93 @@
 /*
- * Tiny service worker: caches the app shell and static assets so the page
- * opens offline. Network responses refresh the cache; API calls (/api/*) are
- * never cached.
+ * Ballpark AI service worker.
+ *
+ * The static site stays playable offline: network-first for same-origin GETs
+ * with a cached fallback. Network-first means a new deployment cannot get
+ * stuck behind an older cached script, style or page; the cache is only used
+ * when the network fails. API calls (/api/*) and cross-origin requests (AI
+ * endpoints, the contact form) are never cached or intercepted.
  */
-const CACHE = 'ballpark-ai-v1';
+const CACHE = 'ballpark-ai-v2';
+const CORE = [
+  './',
+  './manifest.webmanifest',
+  './favicon.svg',
+  './icon.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png',
+  './apple-touch-icon.png',
+  './og-image.png',
+];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(['./'])).catch(() => {}));
-  self.skipWaiting();
+  event.waitUntil(
+    caches
+      .open(CACHE)
+      .then((cache) => cache.addAll(CORE).catch(() => {}))
+      .then(() => self.skipWaiting()),
+  );
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))),
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim()),
   );
-  self.clients.claim();
 });
 
+/**
+ * Fetch from the network first and cache only successful responses. When the
+ * network is unavailable, fall back to the cache (and for navigations to the
+ * app shell at './').
+ * @param {Request} request
+ * @param {string} [fallback]
+ * @returns {Promise<Response>}
+ */
+async function networkFirst(request, fallback) {
+  try {
+    const res = await fetch(request);
+    if (res && res.ok) {
+      const copy = res.clone();
+      caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
+    }
+    return res;
+  } catch (err) {
+    const hit = await caches.match(request);
+    if (hit) return hit;
+    if (fallback) {
+      const shell = await caches.match(fallback);
+      if (shell) return shell;
+    }
+    throw err;
+  }
+}
+
 self.addEventListener('fetch', (event) => {
-  const req = event.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.origin !== self.location.origin || url.pathname.includes('/api/')) return;
-  event.respondWith(
-    fetch(req)
-      .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((cache) => cache.put(req, copy)).catch(() => {});
-        return res;
-      })
-      .catch(() => caches.match(req).then((hit) => hit || caches.match('./'))),
-  );
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+  if (url.pathname.includes('/api/')) return;
+
+  // Never intercept Vite's dev modules (the worker is only registered in
+  // production builds, but skip them anyway so a stale registration cannot
+  // serve old source files during development).
+  if (
+    url.pathname.includes('/src/') ||
+    url.pathname.includes('/@vite/') ||
+    url.pathname.includes('/@id/') ||
+    url.pathname.includes('/node_modules/')
+  ) {
+    return;
+  }
+
+  if (request.mode === 'navigate') {
+    event.respondWith(networkFirst(request, './'));
+    return;
+  }
+
+  event.respondWith(networkFirst(request));
 });

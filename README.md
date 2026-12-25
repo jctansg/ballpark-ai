@@ -55,11 +55,20 @@ The key never goes to our servers; there is no backend for the AI calls.
 ## SEO and languages
 
 - Astro renders every page with localized `<title>`, description, keywords,
-  canonical, `hreflang` alternates, Open Graph and Twitter meta tags
-  (`src/layouts/Base.astro`, `src/lib/seo.js`, `src/data/seo.js`).
-- JSON-LD (`WebApplication` schema) is embedded in the head.
-- `/sitemap.xml` and `/robots.txt` are generated at build time
+  canonical, `hreflang` alternates, Open Graph, Twitter meta tags (with image
+  alt) and PWA meta tags (`src/layouts/Base.astro`, `src/lib/seo.js`,
+  `src/data/seo.js`).
+- JSON-LD (`WebApplication` schema with author, sameAs and image) is embedded
+  in the head; 404 pages are `noindex, follow` with no canonical or JSON-LD.
+- `/sitemap.xml` (all 12 languages with hreflang alternates, daily change
+  frequency) and `/robots.txt` are generated at build time
   (`src/lib/sitemap.js`).
+- PWA: `public/manifest.webmanifest` provides standalone install icons
+  (192/512 PNG, maskable and SVG), the Apple touch icon and app meta tags.
+  `public/sw.js` is registered only in production (`src/layouts/Base.astro`),
+  caches the core shell and icons, serves network-first with an offline
+  fallback, and skips `/api/*`, dev modules and cross-origin requests. Dev
+  clears any old registration and cache.
 - Twelve languages: English at `/`, others at `/zh/`, `/es/`, `/fr/`, `/id/`,
   `/pt/`, `/ru/`, `/ar/`, `/ja/`, `/ko/`, `/vi/`, `/hi/`. The header language
   selector switches pages. UI strings live in `src/lib/i18n.js`, and the

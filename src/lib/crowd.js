@@ -32,6 +32,12 @@ export function standing(counts, guess, answer) {
   return { worse, others: Math.max(0, total - 1) }
 }
 
+/**
+ * FNV-1a string hash used to seed the deterministic sample crowd for a
+ * comparison id, so the preview shows the same made-up guesses every reload.
+ * @param {string} s
+ * @returns {number} unsigned 32-bit hash
+ */
 const hash = (s) => [...s].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619), 2166136261)
 
 /**
